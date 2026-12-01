@@ -1,0 +1,49 @@
+name: Zero-RNG Algebraic Verification (65/65)
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: [ "3.11", "3.12" ]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install NumPy
+        run: python -m pip install --upgrade pip numpy
+
+      - name: Run 65/65 Zero-RNG algebraic self-tests
+        run: python3 hiv_torus_engine.py --self-test
+
+      - name: Static Zero-RNG AST guard & receipt check
+        run: |
+          python3 -c '
+          import ast, json, pathlib
+          src = pathlib.Path("hiv_torus_engine.py").read_text(encoding="utf-8")
+          tree = ast.parse(src)
+          for node in ast.walk(tree):
+              if isinstance(node, ast.Import):
+                  assert all(a.name != "random" for a in node.names), "RNG import detected"
+              elif isinstance(node, ast.ImportFrom):
+                  assert node.module != "random", "RNG import detected"
+              elif isinstance(node, ast.Attribute):
+                  assert node.attr != "random", "RNG attribute detected"
+          rec = json.loads(pathlib.Path("results/verification_receipt.json").read_text(encoding="utf-8"))
+          assert rec["zero_rng"] is True
+          assert rec["algebraic_self_test"]["passed"] == 65
+          assert len(rec["parameter_provenance_audit"]["UNJUSTIFIED"]) == 0
+          print("[PASS] Zero-RNG AST guard & verification_receipt.json integrity confirmed!")
+          '
