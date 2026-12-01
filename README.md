@@ -7,6 +7,7 @@
 
 [![Zenodo DOI v1](https://zenodo.org/badge/DOI/10.5281/zenodo.24710870.svg)](https://doi.org/10.5281/zenodo.24710870)
 [![Zenodo All Versions](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.24710869-0b7285.svg)](https://doi.org/10.5281/zenodo.24710869)
+[![CI Verification](https://github.com/Dr-Logvinovich/hiv-codon-torus/actions/workflows/verify.yml/badge.svg)](https://github.com/Dr-Logvinovich/hiv-codon-torus/actions/workflows/verify.yml)
 [![Zero-RNG Self-Tests](https://img.shields.io/badge/Zero--RNG%20Algebra-65%2F65%20PASS-1b9e77.svg)](results/verification_receipt.json)
 [![Live HXB2 Checks](https://img.shields.io/badge/Live%20NCBI%20HXB2-6%2F6%20PASS-2b8a3e.svg)](results/verification_receipt.json)
 [![Human T2T Audit](https://img.shields.io/badge/Human%20T2T--CHM13v2.0-6.23%20Gb%20%2B%20130%2C857%20Proteins-6a3d9a.svg)](results/track_H10_full_human_3Gb.md)
@@ -75,7 +76,7 @@ For any DNA or cDNA sequence, the lag-3 adjacent triplet-pair count tensor **B �
   W_-- = 1/4 · (M − TM − RM + SM)    (T = −1, R = −1 : PR2-breaking chiral flow)
 
   Pythagorean Identity :  ‖M‖_F² = ‖W_++‖_F² + ‖W_+-‖_F² + ‖W_-+‖_F² + ‖W_--‖_F²   (err = 0.0 on HXB2)
-  V_4-Closed Screen    :  ℝ^(64×64) = E_496 ⊕ E_3600                               (leak = 5.42×10⁻¹⁰ × 10⁻¹⁰)
+  V_4-Closed Screen    :  ℝ^(64×64) = E_496 ⊕ E_3600                               (leak = 5.42×10⁻²⁰ on HXB2)
   3600-D Step Invariant:  ‖Π_nonenv(ΔW_-+)‖_F² = 705 / 256                         (Self-Test #61)
   Exact Degree-6 Dose  :  E[B(ε)] = Σ_{m=0..6} ε^m · C_m,   C_0 = B(0), C_1 = J,   Σ C_m = 0  (m ≥ 1)
   Theorem H0 (Uniform) :  Context-free A→G: ‖dM_{W_+-}‖² = 3/8192, ‖dM_{W_--}‖² = 0
@@ -329,9 +330,23 @@ hiv-codon-torus/
 
 ---
 
-## Companion Ecosystem & Citation
+## The Double-Stranded Codon Torus Ecosystem (5 Open-Source Repositories)
 
-This repository extends the double-stranded codon-torus algebraic framework developed in [`Dr-Logvinovich/codon-torus-syntax`](https://github.com/Dr-Logvinovich/codon-torus-syntax).
+This repository is part of a unified, **100% Zero-RNG** open-science research suite developed by **Victor Logvinovich** and **Dr. Jean-Claude Perez**, applying exact Klein V<sub>4</sub> spectral algebra on the discrete codon torus **𝕋<sub>4</sub><sup>3</sup> = (ℤ/4ℤ)<sup>3</sup>** across genes, complete human chromosomes, viruses, cancer, animal longevity, and HIV-1 therapeutics:
+
+| Repository | Biological Scale & Primary Focus | Core Deliverables |
+| :--- | :--- | :--- |
+| **[`codon-torus-syntax`](https://github.com/Dr-Logvinovich/codon-torus-syntax)** | **Core Algebraic Foundation & Multi-Taxon Genes** | Exact `496 + 3600` screen algebra, Zero-RNG null towers, codon memory spectrum, synthetic genome forensics (`JCVI-syn1.0`/`3.0`), and duplex-safe mRNA compiler |
+| **[`human-t2t-torus-atlas`](https://github.com/Dr-Logvinovich/human-t2t-torus-atlas)** | **Complete Human Karyotype (`T2T-CHM13v2.0`)** | Full 24-chromosome (`chr1`–`chrY`) telomere-to-telomere Klein V<sub>4</sub> spectral atlas, euchromatin vs. satellite heterochromatin decomposition, and toric ideograms |
+| **[`virome-oncogenomics-torus`](https://github.com/Dr-Logvinovich/virome-oncogenomics-torus)** | **Human Virome, Oncoviruses & Mutagenesis** | Reference-free chiral detection of integrated viruses and oncoviruses, exact mutational Jacobians, and double-hit mutagenesis operators |
+| **[`longevity-codon-torus`](https://github.com/Dr-Logvinovich/longevity-codon-torus)** | **Comparative Animal Longevity & Ancient DNA** | Multi-species chromosome geometry across living animals, extreme-longevity taxa, ancient humans/hominins, and extinct Ice-Age fauna |
+| **[`hiv-codon-torus`](https://github.com/Dr-Logvinovich/hiv-codon-torus)** *(this repo)* | **HIV-1 / Lentiviruses, Latency (`ASP`) & `ToricVax`** | 11 tracks (`H1`–`H11`), 53-genome locks, 6.23-Gb CRISPR off-target audit, 130,857-protein proteome screen, and 4 deterministic GenBank/FASTA mRNA blueprints |
+
+---
+
+## Citation
+
+If you use this software, monograph, or *in silico* blueprints in your research, please cite:
 
 ```bibtex
 @misc{logvinovich_perez_2026_hiv_codon_torus,
