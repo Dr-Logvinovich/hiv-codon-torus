@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, monograph, or in silico blueprints, please cite it as below."
+title: "Exact Klein V4 Spectral Algebra on the Double-Stranded Codon Torus of HIV-1 and Lentiviruses: Host-Restriction Operators, Second-Strand Latency (ASP), 53-Genome Humanization Locks, Full 3.12-Gb Human T2T-CHM13v2.0 Audits, and Deterministic mRNA Vaccine Design"
+type: software
+version: "3.7.0"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24710870"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24710870"
+    description: "Zenodo v1 release (full monograph + 963-MB frozen data & results archive)"
+  - type: doi
+    value: "10.5281/zenodo.24710869"
+    description: "Zenodo Concept DOI (all versions)"
+url: "https://github.com/Dr-Logvinovich/hiv-codon-torus"
+repository-code: "https://github.com/Dr-Logvinovich/hiv-codon-torus"
+license: MIT
+authors:
+  - family-names: Logvinovich
+    given-names: Victor
+    orcid: "https://orcid.org/0009-0007-2040-6955"
+    affiliation: "Independent Researcher (M.Sc. Physical & Mathematical Sciences), Kobrin, Belarus"
+    email: "lomakez@icloud.com"
+  - family-names: Perez
+    given-names: Jean-Claude
+    orcid: "https://orcid.org/0000-0001-6446-2042"
+    affiliation: "Retired IBM AI European Research Centre / Luc Montagnier Foundation, Montpellier, France"
+    email: "jeanclaudeperez2@gmail.com"
+keywords:
+  - HIV-1
+  - Lentivirus
+  - Codon Torus
+  - Klein Four-Group
+  - Antisense Protein (ASP)
+  - Second-Strand Latency
+  - APOBEC3G
+  - ZAP
+  - 12-nt Perez Resonance
+  - T2T-CHM13v2.0
+  - Lethal Mutagenesis
+  - CRISPR Off-Target Audit
+  - mRNA Vaccine Design
+  - Zero-RNG Bioinformatics
