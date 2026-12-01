@@ -1,0 +1,288 @@
+{
+  "engine": "hiv_torus_engine.py",
+  "version": "3.7.0",
+  "timestamp_utc": "2026-12-01T07:30:31Z",
+  "python": "3.12.1",
+  "numpy": "2.3.2",
+  "platform": "macOS-15.7.7-x86_64-i386-64bit",
+  "script_sha256": "d9123b945a47d09544224efdf9797bf1275739f89595f012ea84f5e0bd8d6a55",
+  "zero_rng": true,
+  "analytical_core_free_parameters": 0,
+  "parameter_provenance_audit": {
+    "DERIVED": [
+      "4 DNA bases & 64 codons (4^3) -> 4096 adjacent triplet pairs",
+      "Klein V_4 = {I, T, R, S} orthogonal subspaces (W_++, W_+-, W_-+, W_--)",
+      "V_4-closed dinucleotide screen ranks: 496 = 16*16 + 16*16 - 4*4; complement = 3600",
+      "Exact rational de novo norms: 3/8192 (context-free W_+-) and 3/524288 (ADAR1/APOBEC3G W_--)",
+      "Exact non-colliding single-site 3600-D barrier invariant: 705/256",
+      "Exact binomial half-dose immunosenescence limit: sqrt(1000) = 31.623x",
+      "Exact 400/400 dipeptide & 8000/8000 tripeptide safe Viterbi feasibility (sole Hom4 obstruction: WG)"
+    ],
+    "BIOLOGICAL": [
+      "9-mer MHC-I CTL epitope length & canonical P2/P9 supertype anchors (Sidney et al. 2008)",
+      "10-bp B-DNA nucleosome wrapping pitch vs 12-nt (4-codon) HIV/SIV resonance hypothesis (Perez 2017)",
+      "ASP >= 150 aa intact protein threshold in HIV-1 M (Cassan et al. 2016; HXB2 ASP = 189 aa)",
+      "Human HBA1 (NM_000558.5) 5'-UTR, HBB (NM_000518.5) 3'-UTR, Kozak CCACC, BNT162b2 TGATAA & A30-L10-A70",
+      "Forbidden IVT/regulatory motifs: BspQI, BsaI, T7 terminator, polyA (AATAAA/ATTAAA), SD (AGGAGG)",
+      "30-40 bp MDA5/PKR innate dsRNA activation threshold (audited conservatively down to >=10 bp)"
+    ],
+    "STATISTICAL": [
+      "Exact DP Mann-Whitney U, exact Fisher 2x2 test, Spearman rho_S, Benjamini-Hochberg FDR (alpha=0.05)",
+      "Strict Discovery (10 HIV-1 M vs 17 SIV) vs Held-Out OOS Validation (9 live clinical patients)"
+    ],
+    "ENGINEERING": [
+      "Viterbi hard constraints enforced via exact math.inf masking (zero arbitrary big-M penalties)",
+      "Viterbi soft Pareto weights: u_w=3.5, neg_log_CAI=4.0, ramp_gc_w=3.8 (first 12 codons), ambush_w=5.5, hom4=45.0, a3_j=25.0 (verified across 7-point 1D & 2D sweeps)",
+      "Blind chiral radar window = 3,000 bp (step 500 bp); 250-kb T2T euchromatin benchmark windows"
+    ],
+    "UNJUSTIFIED": []
+  },
+  "viterbi_vaccine_design_weights": {
+    "hard_constraints": {
+      "CpG": 0,
+      "TTTT": 0,
+      "Antisense_Stops": 0,
+      "Forbidden_IVT_Motifs": 0,
+      "Protein_Identity_pct": 100.0
+    },
+    "soft_pareto_weights": {
+      "u_cnt": 3.5,
+      "neg_log_CAI": 4.0,
+      "ramp_gc_first12": 3.8,
+      "ambush_stop_reward": 5.5,
+      "hom4_penalty": 45.0,
+      "a3_j_penalty": 25.0
+    }
+  },
+  "t2t_24chr_mode": "FULL_3.12Gb_NPZ (human_t2t_euch_ref_v2_8.npz) + 24x250kb Live Radar",
+  "t2t_npz_sha256": "0e8c27327d5f373ba71e1134742303c3b4067fe02ba0148766b9374de71dd54d",
+  "full_human_3_12Gb_sha256": "1e57906a609bf97fdb8e23120e6e6ab4f9a516fb6d28276086e890f1ea4c8370",
+  "full_human_proteome_sha256": "3dcb56d2f8781f8966dd741c14d9a9f05577d5af99734ffaa3c246c1ad5e8742",
+  "vaccine_blueprint_sha256": {
+    "vaccine_blueprint/HIV1_ToricVax_v1_all_constructs.gb": "067531ee6967db6c68f7f0089d029a9c5be262682d20c96c4b7830eba87a4152",
+    "vaccine_blueprint/ToricVax_H1_Mosaic.gb": "1d5606b14aef1c8599162002f313cc81e9fb5fbd5f33c0735477e076856d0904",
+    "vaccine_blueprint/ToricVax_H2_GagG2A.gb": "ab60828e67aac130e2237edc89185e59f67b83789a99a39431bebcdb0825bdca",
+    "vaccine_blueprint/ToricVax_H3_VifDetox.gb": "9e02c615ac8db9153e1d99a3a4177167241ce0799a0bf02ba0335855d9c362eb",
+    "vaccine_blueprint/ToricVax_H4_LocksASP.gb": "f583ab7f7c5d9aad83129b8b79d16d736e6a32105368c4c7b99e5f21d3ca71d4",
+    "vaccine_blueprint/HIV1_ToricVax_v1_IVT_DNA_templates.fasta": "75ee64f3027370d1fe1cbf9aa956c20a864cff3beb238e82032d1903969e5072",
+    "vaccine_blueprint/HIV1_ToricVax_v1_mature_mRNA.fasta": "a862bfa2ddb432d5591566eaf3ba859fc136861aa0f0b20776993f2968c31cef",
+    "vaccine_blueprint/HIV1_ToricVax_v1_epitope_map.tsv": "33247ffd48353c2a5e6e693344ed5f28eb2e03c2ea04b8c039c10fc44f560010",
+    "vaccine_blueprint/pan_hiv1M_safe_crispr_guides_6Gb.tsv": "21f484dd83c3194e8e7da1efcb38327e2a0d06c52e088b023e70c687e72a1b38"
+  },
+  "algebraic_self_test": {
+    "passed": 65,
+    "total": 65,
+    "status": "PASS"
+  },
+  "live_genome_hxb2_check": {
+    "hxb2_length_9181_and_acc": true,
+    "hxb2_klein_pythagorean_err": 0.0,
+    "hxb2_revcomp_equivariance_err": 0.0,
+    "hxb2_496_3600_leak_err": 5.421010862427522e-20,
+    "hxb2_deg6_conservation_err": 0.0,
+    "hxb2_zap_sym_denovo_err": 1.0848067983662712e-35,
+    "hxb2_spliced_tat_rev_bp": [
+      261,
+      351
+    ],
+    "hxb2_9genes_parsed_total_TGG": 90,
+    "hxb2_fasta_sha256": "ebd09bd80c69284068fd9399090a021af16e15a23574ec23e01bd64c3ae00a0b"
+  },
+  "n_genomes_audited": 36,
+  "track_h11_lock_audit_genomes": 53,
+  "track_h11_congo_controls_n": 18,
+  "genome_sha256_ledger": {
+    "HIV1_M_B_HXB2": {
+      "acc": "NC_001802.1",
+      "len": 9181,
+      "sha256": "ebd09bd80c69284068fd9399090a021af16e15a23574ec23e01bd64c3ae00a0b"
+    },
+    "HIV1_M_B_LAI": {
+      "acc": "K02013.1",
+      "len": 9229,
+      "sha256": "2fc633aab67c84e73a8c848346f658c3eb92b09efae3aff82f153d4cb294d621"
+    },
+    "HIV1_M_A1": {
+      "acc": "AB253429.1",
+      "len": 9690,
+      "sha256": "f43543297fa6c47aec5e6e0060fda67d9361fb45caadfeed05ab6bddf1530fd4"
+    },
+    "HIV1_M_C": {
+      "acc": "U46016.1",
+      "len": 9031,
+      "sha256": "1f4c1ba1598e143cb97ac03da9ca417aac8412f6f7b1ec3802e9dc2ac8ae3602"
+    },
+    "HIV1_M_D": {
+      "acc": "K03454.1",
+      "len": 9176,
+      "sha256": "59293f960c816b6dd604c90dac65f893798fbba47e695dfcd9dc97f021108acb"
+    },
+    "HIV1_M_F1": {
+      "acc": "AF077336.1",
+      "len": 8903,
+      "sha256": "a2387a3234926b0258aeb9d47d52809ff2cb50dc71565af4694b05685ceaa912"
+    },
+    "HIV1_M_G": {
+      "acc": "AF084936.1",
+      "len": 9707,
+      "sha256": "0d3346988d321c55cfcf85ce0f1f7c8a91363a426c61c85014b7b402247c2708"
+    },
+    "HIV1_M_H": {
+      "acc": "AF190127.1",
+      "len": 9056,
+      "sha256": "cefc453f465ff6d998c205d69ea5aa95ef6fdc04d56890634c441249ee9c1654"
+    },
+    "HIV1_M_CRF01_AE": {
+      "acc": "U54771.1",
+      "len": 9203,
+      "sha256": "0d2821875d7bdef12b24721f120175c7e7474c1fe011a92e1dc5446ba66dcf6f"
+    },
+    "HIV1_M_CRF02_AG": {
+      "acc": "L39106.1",
+      "len": 9201,
+      "sha256": "386051e20194c92dfcc7e32513043296f1c7310657cff5f6380fe1ba44c4abcb"
+    },
+    "HIV1_O_ANT70": {
+      "acc": "L20587.1",
+      "len": 9754,
+      "sha256": "12ed9713f4ebded72dc83c17fa93299e2246a061e84c35702048b4b28cca8029"
+    },
+    "HIV1_N_YBF30": {
+      "acc": "AJ006022.1",
+      "len": 9182,
+      "sha256": "5c41543b6c7e5f18a8c3d584a0ee5749f6f2564f755b00f9eece7502610e5964"
+    },
+    "HIV1_P_RBF168": {
+      "acc": "GU111555.1",
+      "len": 9869,
+      "sha256": "3eb03aa0820d65e987bdb7fa56975ea2fcb4148edb944ac64b6ab9a05690dee3"
+    },
+    "SIVcpz_Ptt_MB66": {
+      "acc": "DQ373063.1",
+      "len": 9281,
+      "sha256": "f2934c2579642020df0576c100f3e7902c5071195e0d6dab8e01da12b0c2163d"
+    },
+    "SIVcpz_Ptt_GAB1": {
+      "acc": "X52154.1",
+      "len": 9811,
+      "sha256": "8a5500f221ce15c0680b045b4b74c1dcf8d728d1b9c8a95527e5e3958c393ef1"
+    },
+    "SIVcpz_Pts_TAN1": {
+      "acc": "AF447763.1",
+      "len": 9326,
+      "sha256": "daa9656a61e999007e1f18f73e1472e0bced1c4888fcbfcb8b528d62ed9ee8e7"
+    },
+    "SIVgor_CP684": {
+      "acc": "FJ424871.1",
+      "len": 9143,
+      "sha256": "c9b680be3d40a376c957d906a3dbd51f8b0c2e4fabb9aa7d4f721dfa4e983dc2"
+    },
+    "HIV2_A_BEN": {
+      "acc": "NC_001722.1",
+      "len": 10359,
+      "sha256": "4b66331a085e2645b50a80f0dc11a0783c7004db7c40755c0a36a5f2a3d1a597"
+    },
+    "HIV2_B_EHO": {
+      "acc": "U27200.1",
+      "len": 10351,
+      "sha256": "94e1b2cc0957037be1b43b0beb654413af07795e5f2c6e1e5871407dca21296b"
+    },
+    "SIVsmm_SL92b": {
+      "acc": "AF334679.1",
+      "len": 9613,
+      "sha256": "10f74f46913134fa77fcf6285f59e2b344ce697267c54a59a6f5687ae31a8957"
+    },
+    "SIVmac239": {
+      "acc": "M33262.1",
+      "len": 10535,
+      "sha256": "3f411efdfbd646795a4f935d25efe4f41951fc9803539827704cb876907bd102"
+    },
+    "SIVagm_ver": {
+      "acc": "NC_001549.1",
+      "len": 9623,
+      "sha256": "22fbc51d621a12e996d786a42f34f0bb4cd8ebbfaa544ff9c49b71b2bca69d51"
+    },
+    "SIVagm_sab1": {
+      "acc": "U04005.1",
+      "len": 10036,
+      "sha256": "d1b7dfc81422f03df3b865bd06d92c8348571e1ca78b267ea52b4ca60d10b1e9"
+    },
+    "SIVmnd1_GB1": {
+      "acc": "M27470.1",
+      "len": 9215,
+      "sha256": "a36a7b57ca9b8192705ebbcc421931278df8fadb2d74d0bf35a3f91aaad72b19"
+    },
+    "SIVsyk173": {
+      "acc": "L06042.1",
+      "len": 9597,
+      "sha256": "a80bbfd760b82828dc0489c52aa757de2276727b5265b10cb20d86a06fd11947"
+    },
+    "SIVcol_CGU1": {
+      "acc": "AF301156.1",
+      "len": 8728,
+      "sha256": "2ef8522e9fe4879685e237b00d9029df5952779b906d79d334fead7ea86bac72"
+    },
+    "FIV_Petaluma": {
+      "acc": "NC_001482.1",
+      "len": 9474,
+      "sha256": "2b24ce9a0bed5199c3b5f9236b048d771c31f49e72e2fe1207e316bfbc1f2437"
+    },
+    "BIV_R29": {
+      "acc": "NC_001413.1",
+      "len": 8482,
+      "sha256": "00358ee698dc0d3345bdb96ef499370a016ee1310296bb4f6dbda1d67c930488"
+    },
+    "EIAV": {
+      "acc": "NC_001450.1",
+      "len": 8359,
+      "sha256": "20df30af753484a54ef495137d1fb1f32f34bbd0cb6018ab6f9aa1d785344e4d"
+    },
+    "Visna_Maedi": {
+      "acc": "NC_001452.1",
+      "len": 9202,
+      "sha256": "25ce2cf76cbb006e6ee14ee28c3ece08acde318174f102cc64caef7869062b8b"
+    },
+    "CAEV": {
+      "acc": "NC_001463.1",
+      "len": 9189,
+      "sha256": "2c2fea47f7b36a24f5afb3537132dea26571e1f8a66560b08d9e35e0b67b7bc2"
+    },
+    "HTLV1": {
+      "acc": "NC_001436.1",
+      "len": 8507,
+      "sha256": "4bf7ce91a76fd08ac1d92588b778459dbe3d4f6607c820eeb4608f12826f06c3"
+    },
+    "HTLV2": {
+      "acc": "NC_001488.1",
+      "len": 8952,
+      "sha256": "9935da1d7a5c670790db8e6331f95561f0774754945bd1d675e9fd782a12c748"
+    },
+    "PFV_Foamy": {
+      "acc": "NC_001736.1",
+      "len": 13242,
+      "sha256": "dbc6489f69b58bd34fe7bc738875842940ad7236ee3293606be937dd404478d9"
+    },
+    "HERV_K113": {
+      "acc": "AY037928.1",
+      "len": 9472,
+      "sha256": "7d726aecd14ab52d1528936f28ae90e98d3de6096bd8a145d5b84cbb07d17ab0"
+    },
+    "HERV_K115": {
+      "acc": "AY037929.1",
+      "len": 9463,
+      "sha256": "8f09164ea51846d37f90129429c1652aae8f2c1a5be963f6556270f1e1ce1ba8"
+    }
+  },
+  "figures_generated": [
+    "fig_H1_lentivirus_atlas.png",
+    "fig_H2_hxb2_microscope.png",
+    "fig_H3_lethal_mutagenesis.png",
+    "fig_H4_kill_vectors_and_radar.png",
+    "fig_H5_adversarial_radar_and_escape.png",
+    "fig_H6_vaccine_age_t2t24.png",
+    "fig_H7_vaccine_blueprint.png",
+    "fig_H8_full_human_3Gb_and_cryptic.png",
+    "fig_H9_integration_mimicry_and_asp.png",
+    "fig_H10_congo_chimera_and_locks.png"
+  ]
+}

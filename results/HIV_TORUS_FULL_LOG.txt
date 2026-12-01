@@ -1,0 +1,523 @@
+================================================================================================
+HIV & LENTIVIRUS KLEIN V_4 CODON-TORUS ENGINE v3.7.0 — FULL RUN LOG
+Timestamp UTC : 2026-12-01T07:08:26Z
+Command       : hiv_torus_engine.py --all --full-human-dna
+================================================================================================
+[HIV SELF-TEST v3.7.0] Running 65 exact Zero-RNG algebraic checks (software/math verification; strictly separate from biological claims)...
+[PASS] 65/65 exact Zero-RNG algebraic self-tests passed!
+
+[LIVE GENOME CHECK] Verifying engine on real NCBI HIV-1 HXB2 (NC_001802.1)...
+[PASS] 6/6 Live HIV-1 HXB2 genomic checks passed (9,181 bp, 90 in-frame TGG kill-switches)!
+
+[NCBI MANIFEST] Verifying 36 vector-free complete genomes...
+[SAVED] 36/36 verified vector-free genomes -> /Volumes/Мои документы/vich_clean_v34/data/hiv_ncbi_manifest.json
+
+[TRACK H1] Blind Zero-RNG 36-Genome Lentivirus / SIV / HERV-K Audit...
+
+====================================================================================================================
+TRACK H1 CLADE-POOLED ZERO-CENSORING LEDGER (36 Vector-Free Genomes, 6.9 s)
+====================================================================================================================
+Clade               n  Pairs N    A%   GC%   CpG  AG/GG  PR2ok%  3600D%  I_nonbr  cosM2_M  cosWmm_M
+--------------------------------------------------------------------------------------------------------------------
+hiv1_M             10   92,321 35.9% 41.9%  0.20   0.99   55.0%   60.2%   0.0912   +1.000    +1.000
+hiv1_ONP            3   28,469 34.9% 42.8%  0.19   1.01   61.7%   44.5%   0.0474   +0.453    +0.541
+siv_ape             4   37,462 34.9% 42.6%  0.20   1.01   61.2%   35.5%   0.0404   +0.486    +0.612
+hiv2_smm            4   40,838 33.8% 44.7%  0.30   1.02   60.2%   50.0%   0.0681   +0.124    +0.335
+siv_monkey          5   47,174 33.8% 43.7%  0.28   1.05   61.6%   30.4%   0.0288   +0.261    +0.412
+lenti_nonprimate    5   44,681 36.2% 40.6%  0.34   0.89   70.4%   24.4%   0.0204   +0.097    +0.277
+retro_ctrl          3   30,686 27.7% 47.1%  0.49   0.87   82.3%   35.8%   0.0358   +0.073    +0.052
+herv_fossil         2   18,925 32.2% 41.8%  0.33   0.91   54.8%   65.0%   0.1471   +0.170    +0.050
+====================================================================================================================
+
+[THM-H4 UNBIASED MIDPOINT PROJECTION] J_mid = 0.5*(J(anc)+J(desc)):
+Evolutionary Shift                   | R2(W_--)  cos A3G  cos A3F cos ADAR | R2(W_+-)  cos A3G  cos A3F cos ADAR
+--------------------------------------------------------------------------------------------------------------------
+SIVcpzPtt -> HIV-1 M (HXB2)          |     0.5%   +0.041   -0.038   +0.041 |     0.6%   -0.012   -0.042   +0.064
+SIVcpzPtt -> HIV-1 M (Sub C)         |     0.2%   -0.037   -0.001   -0.016 |     0.8%   -0.074   -0.009   +0.028
+SIVgor -> HIV-1 Group O              |     0.6%   +0.030   +0.068   +0.024 |     1.6%   +0.110   +0.046   +0.000
+SIVgor -> HIV-1 Group P              |     0.3%   -0.037   -0.035   -0.030 |     3.2%   -0.004   -0.125   +0.175
+SIVsmm -> HIV-2 Group A              |     0.5%   -0.031   +0.056   -0.042 |     2.9%   +0.091   +0.093   -0.160
+SIVsmm -> SIVmac239                  |     1.9%   -0.096   +0.009   +0.042 |     0.7%   -0.071   -0.010   +0.054
+HIV-1 M -> Fossil HERV-K113          |     2.3%   -0.003   +0.147   -0.021 |     5.2%   -0.074   +0.121   +0.017
+POOLED SIV_ape -> HIV-1 M (10g)      |     1.5%   -0.022   -0.063   -0.081 |     1.6%   +0.039   +0.070   -0.123
+POOLED SIV_monkey -> HIV-1 M (10g)   |     6.0%   -0.077   -0.113   -0.187 |    10.2%   +0.053   +0.138   -0.298
+POOLED HIV-1 M -> HERV-K Fossil      |     4.1%   -0.037   +0.066   -0.162 |     5.6%   -0.052   +0.104   -0.005
+
+[TRACK H2] Intra-Genome HIV-1 HXB2 Toric Microscope (9,181 bp, 9 genes + overlaps + 5'->3' scan)...
+
+============================================================================================================================
+TRACK H2 — HIV-1 HXB2 (NC_001802.1) 9-GENE TORIC MICROSCOPE (Zero-RNG, 5.1 s)
+============================================================================================================================
+Gene     Len    A%   GC%   CpG  GG_OE  AG/GG  PR2raw  Om_cond  TGG# TGG/100  Bar/705 AntiStp%
+----------------------------------------------------------------------------------------------------------------------------
+gag     1503 36.9% 44.0%  0.21  1.198   1.08   52.2%   0.0794     9    1.80   0.9697    9.31%
+pol     3006 39.0% 39.3%  0.09  1.268   0.97   55.4%   0.0925    29    2.89   0.9650    7.58%
+vif      579 36.1% 42.0%  0.04  1.275   0.97   53.0%   0.0636     8    4.15   0.9695   11.69%
+vpr      291 32.6% 45.4%  0.21  1.174   1.15   53.7%      n/a     3    3.09   0.9846    6.59%
+tat      261 31.4% 48.7%  0.40  0.927   1.77   50.6%      n/a     1    1.15   0.9858    8.28%
+rev      351 29.9% 51.3%  0.57  1.057   1.26   48.1%   0.0585     1    0.85   0.9485    9.52%
+vpu      249 38.6% 37.8%  0.00  0.939   1.31   50.7%      n/a     2    2.41   0.8732    7.48%
+env     2571 34.7% 41.1%  0.25  1.145   0.97   51.1%   0.0999    31    3.62   0.9470    9.39%
+nef      621 30.6% 49.4%  0.19  1.012   1.35   50.7%   0.1022     6    2.90   0.9501    7.94%
+----------------------------------------------------------------------------------------------------------------------------
+[FRAME OVERLAP DISSECTION]:
+  0-frame (LTR/UTR)         (  571 bp) | A=22.5% | CpG=0.48 | GG=0.983 | PR2=56.3% | Om_cond=0.0474
+  1-frame (Single ORF)      ( 7834 bp) | A=37.1% | CpG=0.15 | GG=1.183 | PR2=51.8% | Om_cond=0.0873
+  2-frame (Dual Overlap)    (  730 bp) | A=30.5% | CpG=0.29 | GG=1.097 | PR2=52.1% | Om_cond=0.0935
+  3-frame (Triple Overlap)  (   46 bp) | <min length>
+[5' -> 3' GENOME GRADIENT SPEARMAN (600-bp windows)]:
+  A_frac              : rho_S = -0.456 (p = 3.22e-04)
+  gc                  : rho_S = +0.114 (p = 3.95e-01)
+  cpg_oe              : rho_S = +0.329 (p = 1.18e-02)
+  gg_oe               : rho_S = -0.227 (p = 8.64e-02)
+  ag_over_gg          : rho_S = +0.073 (p = 5.84e-01)
+  PR2_ok_raw          : rho_S = -0.110 (p = 4.11e-01)
+  W_mm_unb            : rho_S = -0.035 (p = 7.95e-01)
+  Omega_cond_excess   : rho_S = +0.455 (p = 3.27e-04)
+
+[TRACK H3] Exact All-Orders Degree-6 Lethal Mutagenesis on HIV-1 HXB2 (90 in-frame TGG traps)...
+
+====================================================================================================================
+TRACK H3 — EXACT DEGREE-6 LETHAL MUTAGENESIS ON HIV-1 HXB2 (90 In-Frame TGG Traps)
+====================================================================================================================
+Operator               ||J_--||2x1e4 ||H_--||2x1e4  cos(J,H) |  PR2(0) PR2(.05) PR2(.25) PR2(1.0)
+--------------------------------------------------------------------------------------------------------------------
+APOBEC3G_GG_to_AG              0.448         1.929    -0.508 |   52.7%    52.6%    51.9%    47.8%
+APOBEC3F_GA_to_AA              0.433         0.522    -0.360 |   52.7%    53.1%    55.0%    57.0%
+APOBEC3GF_GR_to_AR             0.930         5.294    -0.588 |   52.7%    53.1%    54.6%    53.0%
+ADAR1_HA_to_HG                 1.645        12.606    -0.699 |   52.7%    52.3%    51.1%    51.2%
+ZAP_CpG_sym                    0.077         0.272    -0.760 |   52.7%    52.8%    53.3%    53.3%
+--------------------------------------------------------------------------------------------------------------------
+  APOBEC3G eps=  0.0% -> Expected lethal TGG->TAG stops =   0.0 / 90 | P(0 stops) = 1.00e+00 | PR2-ok = 52.7% | W_mm = 3.028e-05
+  APOBEC3G eps=  1.0% -> Expected lethal TGG->TAG stops =   0.9 / 90 | P(0 stops) = 4.05e-01 | PR2-ok = 52.7% | W_mm = 3.005e-05
+  APOBEC3G eps=  2.0% -> Expected lethal TGG->TAG stops =   1.8 / 90 | P(0 stops) = 1.62e-01 | PR2-ok = 52.6% | W_mm = 2.984e-05
+  APOBEC3G eps=  5.0% -> Expected lethal TGG->TAG stops =   4.5 / 90 | P(0 stops) = 9.89e-03 | PR2-ok = 52.6% | W_mm = 2.926e-05
+  APOBEC3G eps= 10.0% -> Expected lethal TGG->TAG stops =   9.0 / 90 | P(0 stops) = 7.62e-05 | PR2-ok = 52.5% | W_mm = 2.849e-05
+  APOBEC3G eps= 25.0% -> Expected lethal TGG->TAG stops =  22.5 / 90 | P(0 stops) = 5.70e-12 | PR2-ok = 51.9% | W_mm = 2.747e-05
+  APOBEC3G eps= 50.0% -> Expected lethal TGG->TAG stops =  45.0 / 90 | P(0 stops) = 8.08e-28 | PR2-ok = 50.2% | W_mm = 2.950e-05
+  APOBEC3G eps=100.0% -> Expected lethal TGG->TAG stops =  90.0 / 90 | P(0 stops) = 0.00e+00 | PR2-ok = 47.8% | W_mm = 5.101e-05
+
+[NCBI MANIFEST] Verifying 36 vector-free complete genomes...
+[SAVED] 36/36 verified vector-free genomes -> /Volumes/Мои документы/vich_clean_v34/data/hiv_ncbi_manifest.json
+
+[TRACK H4] Therapeutic Kill-Vectors: Theorems H0b, H5 (Judo Trap), H6 & Pan-HIV-1 M 10/10 Chokepoints...
+
+====================================================================================================================
+TRACK H4 — THERAPEUTIC KILL-VECTORS & PAN-HIV-1 M 10/10 ZERO-ESCAPE ATLAS (3.0 s)
+====================================================================================================================
+[THM-H5 EVOLUTIONARY JUDO TRAP — 36 Genomes]:
+  A_frac_vs_SpCas9_NGG_per_kb         : rho_S = -0.700 (p = 2.06e-06)
+  A_frac_vs_Cas12a_TTTV_per_kb        : rho_S = +0.556 (p = 4.30e-04)
+  A_frac_vs_Cas12a_over_Cas9          : rho_S = +0.597 (p = 1.22e-04)
+  A_frac_vs_CAA_share_of_Gln          : rho_S = +0.081 (p = 6.39e-01)
+  A_frac_vs_TGGA_share_of_TGG         : rho_S = +0.694 (p = 2.69e-06)
+  AG_GG_vs_Cas12a_over_Cas9           : rho_S = -0.117 (p = 4.97e-01)
+  HIV1_M_vs_HTLV_HERV_Cas12a_over_Cas9: med 0.356 vs 0.373 (r_rb = -0.120, p = 7.68e-01)
+
+[THM-H6 EXACT MULTI-GENE LETHAL STERILIZATION THRESHOLDS ON HIV-1 HXB2]:
+Kill Modality                   Sites  2-Frame    LD50    LD99   LD99.9      S(1%)      S(5%)
+----------------------------------------------------------------------------------------------------
+APOBEC3G                          117        0   0.59%   3.86%    5.73%   3.09e-01   2.48e-03
+APOBEC3F_TGG_A                     38        0   1.81%  11.41%   16.62%   6.83e-01   1.42e-01
+Vif_Blockade_A3GF                 155        0   0.45%   2.93%    4.36%   2.11e-01   3.52e-04
+CBE_C_to_T                        194        0   0.36%   2.35%    3.50%   1.42e-01   4.77e-05
+Molnupiravir_CT_GA                374        0   0.19%   1.22%    1.83%   2.33e-02   4.66e-09
+Dual_Strike_VifBlock_plus_CBE     349        0   0.20%   1.31%    1.96%   3.00e-02   1.68e-08
+
+[COROLLARY H0b ENZYME CROSS-TALK ON HXB2] cos(APOBEC3G, ADAR1): W_+- = -0.137 | W_-- = +0.175
+[PAN-HIV-1 M 10/10 SUBTYPES] 63 exact 20-mers -> 10 Ultra-Conserved Kill Islands (Top 10):
+  HXB2 4582..4604 (23 bp) | pol+vif        | fd=2 | A3G=1 A3F=0 CBE=2 | Cas9=2 Cas12a=1 | SIVcpz=Y ONP=2/3 RB1_off=0
+  HXB2 4499..4521 (23 bp) | pol            | fd=1 | A3G=1 A3F=1 CBE=0 | Cas9=5 Cas12a=1 | SIVcpz=N ONP=1/3 RB1_off=0
+  HXB2 1921..1941 (21 bp) | pol            | fd=1 | A3G=1 A3F=1 CBE=0 | Cas9=3 Cas12a=2 | SIVcpz=Y ONP=2/3 RB1_off=0
+  HXB2 1620..1641 (22 bp) | gag+pol        | fd=2 | A3G=0 A3F=0 CBE=1 | Cas9=3 Cas12a=1 | SIVcpz=Y ONP=1/3 RB1_off=0
+  HXB2 3719..3738 (20 bp) | pol            | fd=1 | A3G=0 A3F=0 CBE=1 | Cas9=2 Cas12a=1 | SIVcpz=N ONP=0/3 RB1_off=0
+  HXB2 8610..8635 (26 bp) | nef            | fd=1 | A3G=0 A3F=0 CBE=0 | Cas9=6 Cas12a=3 | SIVcpz=Y ONP=3/3 RB1_off=0
+  HXB2 4327..4346 (20 bp) | pol            | fd=1 | A3G=0 A3F=0 CBE=0 | Cas9=5 Cas12a=3 | SIVcpz=Y ONP=3/3 RB1_off=0
+  HXB2  307..353  (47 bp) | gag            | fd=1 | A3G=0 A3F=0 CBE=0 | Cas9=5 Cas12a=1 | SIVcpz=N ONP=1/3 RB1_off=0
+  HXB2 1874..1902 (29 bp) | pol            | fd=1 | A3G=0 A3F=0 CBE=0 | Cas9=1 Cas12a=0 | SIVcpz=N ONP=0/3 RB1_off=0
+  HXB2 1363..1384 (22 bp) | gag            | fd=1 | A3G=0 A3F=0 CBE=0 | Cas9=0 Cas12a=1 | SIVcpz=N ONP=0/3 RB1_off=0
+
+[THM-H6-NoGo] Out-of-frame 1-hit dual-stops (same strand) = 0 (EXACT ZERO); Sense+Antisense 1-hit dual-stops = 80.
+[THM-H7 SYNONYMOUS ESCAPE FLOOR ON HXB2] Irreducible Trp(W)=90 | Gln(Q)=179 (CAA=97, CAG=82) | Escapable Arg CGA=15/197 (7.61% vs 16.67% null!)
+  APOBEC3G_Trp_plus_W_G_lock    : floor=117/117 (100.0% locked) | LD99.9 native=5.73% -> worst-case escape=5.73%
+  APOBEC3F_W_A_dipep_lock       : floor= 27/38  ( 71.1% locked) | LD99.9 native=16.62% -> worst-case escape=22.57%
+  Vif_Blockade_exact_lock       : floor=144/155 ( 92.9% locked) | LD99.9 native=4.36% -> worst-case escape=4.68%
+  CBE_Gln_only                  : floor=179/194 ( 92.3% locked) | LD99.9 native=3.50% -> worst-case escape=3.79%
+  Dual_Strike_exact_lock        : floor=323/349 ( 92.6% locked) | LD99.9 native=1.96% -> worst-case escape=2.12%
+  Molnupiravir_2xTrp_plus_Gln   : floor=359/374 ( 96.0% locked) | LD99.9 native=1.83% -> worst-case escape=1.91%
+  [THM-H7b DIPEPTIDE CROSS-BOUNDARY LOCK] Locked TGG|G (W-ADEGV)=27 | Locked TGG|A (W-IMTNK)=27 | Frustrated W-R (ZAP vs A3F)=8 | Escapable W-S=5
+  Dual-Impact (STOP in Frame 1 + Missense in Frame 2): A3G=15 | CBE=17 | Dual-Strike=39
+[THM-H8 TWO-PINCER ZAP vs APOBEC3G ACROSS 9 GENES] rev/tat CpG=0.484 vs pol/vif/vpu CpG=0.043 (11.3x) | vif TGG rank = #1/9 | rho_S(A%, CpG)=-0.717 (p=0.030)
+[3-ISLAND PAN-HIV-1 M EXCISION COCKTAIL] gag (307..353) + pol+vif (4582..4604) + nef (8610..8635) -> excises 8,329 bp (90.7% of provirus!), RB1 off-targets = 0
+
+====================================================================================================================
+TRACK H5 — ALIGNMENT-FREE LATENT HIV-1 PROVIRUS CHIRAL RADAR ON REAL HUMAN RB1 (185,144 bp, 2.9 s)
+====================================================================================================================
+  real_Human_RB1_plus    | ins=92,572..101,753 | peak=94,000 (HIT) | W_--= 1.08x | Z =  +14.0 sigma (+) | sum_pol= +907.6
+  real_Human_RB1_minus   | ins=92,572..101,753 | peak=100,500 (HIT) | W_--= 1.11x | Z =  -13.7 sigma (-) | sum_pol= -905.4
+  real_Human_RB1_hh      | ins=92,572..110,934 | peak=94,000 (HIT) | W_--= 1.08x | Z =  +13.8 sigma (+) | sum_pol=  +18.3
+  OOS_RB1_SubC_plus      | ins=92,572..101,603 | peak=94,000 (HIT) | W_--= 1.04x | Z =   +8.0 sigma (+) | sum_pol= +481.0
+  OOS_RB1_SubC_minus     | ins=92,572..101,603 | peak=100,500 (HIT) | W_--= 1.02x | Z =   -7.9 sigma (-) | sum_pol= -487.4
+  OOS_RB1_SubA1_plus     | ins=92,572..102,262 | peak=94,500 (HIT) | W_--= 1.01x | Z =   +8.4 sigma (+) | sum_pol= +498.5
+  OOS_RB1_GroupO_plus    | ins=92,572..102,326 | peak=95,000 (HIT) | W_--= 1.15x | Z =   +5.2 sigma (+) | sum_pol= +224.7
+  OOS_RB1_SubC_Hyper15   | ins=92,572..101,603 | peak=94,500 (HIT) | W_--= 1.11x | Z =   +7.6 sigma (+) | sum_pol= +444.5
+  NEG_RB1_HERV_K113      | ins=92,572..102,044 | peak=96,500 (HIT) | W_--= 1.08x | Z =   +3.0 sigma (+) | sum_pol=  +49.8
+  NEG_RB1_HTLV1          | ins=92,572..101,079 | peak=131,500 (MISS) | W_--= 1.03x | Z =   +2.8 sigma (+) | sum_pol=  +10.6
+  NEG_RB1_Clean_NULL     | ins=92,572..92,572 | peak=123,000 (MISS) | W_--= 1.04x | Z =   +3.0 sigma (+) | sum_pol=   +0.0
+  pr2_null_flank_plus    | ins=49,500..58,681 | peak=51,000 (HIT) | W_--= 2.05x | Z =  +30.9 sigma (+) | sum_pol= +940.2
+  pr2_null_flank_minus   | ins=49,500..58,681 | peak=53,000 (HIT) | W_--= 1.90x | Z =  -29.6 sigma (-) | sum_pol= -935.9
+
+[NCBI MANIFEST] Verifying 36 vector-free complete genomes...
+[SAVED] 36/36 verified vector-free genomes -> /Volumes/Мои документы/vich_clean_v34/data/hiv_ncbi_manifest.json
+
+[TRACK H6] Toric Vaccine Optimizer (Pan-HIV-1 M 10/10 CTL 9-mers + Theorem H9 Viterbi mRNA)...
+
+====================================================================================================================
+TRACK H6 — TORIC VACCINE DESIGN: PAN-HIV-1 M 10/10 CTL EPITOPES & THEOREM H9 VITERBI mRNA (0.3 s)
+====================================================================================================================
+Gene      AA  10/10 9-mers  Conserved %  Merged Domains
+------------------------------------------------------------
+gag      500            23         4.7%               7
+pol     1001           119        12.0%              24
+vif      192             2         1.1%               1
+vpr       96             0         0.0%               0
+tat       86             0         0.0%               0
+rev      116             1         0.9%               1
+vpu       82             2         2.7%               1
+env      856             9         1.1%               4
+nef      206             0         0.0%               0
+
+[THM-H9 EXACT VITERBI TORIC mRNA VACCINE OPTIMIZATION (100.00% IDENTICAL PROTEIN)]:
+Construct / Encoding                                GC%     U%  CpG#  TTTT#  Hom4#    CAI  AntiStp   PR2%
+------------------------------------------------------------------------------------------------------------------
+HIV1_Gag_500aa [Native_HIV1]                      44.1%  19.1%    15      8     50  0.703       31  52.1%
+HIV1_Gag_500aa [naive_max_human]                  63.6%  10.3%    73      0     38  1.000        0  53.3%
+HIV1_Gag_500aa [toric_zap_stealth]                58.7%  11.6%     0      0     29  0.942        0  52.2%
+HIV1_Gag_500aa [toric_zap_polyU_shield]           57.5%  11.6%     0      0      0  0.934        0  53.2%
+HIV1_Vif_192aa [Native_HIV1]                      42.0%  21.9%     1      3     15  0.695       12  52.7%
+HIV1_Vif_192aa [naive_max_human]                  61.6%  12.0%    23      0     15  1.000        0  53.0%
+HIV1_Vif_192aa [toric_zap_stealth]                57.6%  13.9%     0      0     14  0.951        0  53.3%
+HIV1_Vif_192aa [toric_zap_polyU_shield]           56.2%  13.9%     0      0      1  0.944        0  51.9%
+Pan_HIV1M_GagPolVif_Mosaic [naive_max_human]      73.9%   9.5%   151      0     88  1.000        0  51.7%
+Pan_HIV1M_GagPolVif_Mosaic [toric_zap_stealth]    64.8%  10.9%     0      0     15  0.923        0  55.4%
+Pan_HIV1M_GagPolVif_Mosaic [toric_zap_polyU_shield]  64.1%  10.9%     0      0      0  0.919        0  56.8%
+
+[TOP 12 PAN-HIV-1 M 10/10 ZERO-ESCAPE MHC-I 9-MER CTL EPITOPES (Gag/Pol/Vif Priority)]:
+  pol  HXB2 3311..3337  | WQATWIPEW | frame_depth=1 | locked_WQ=4
+  pol  HXB2 3314..3340  | QATWIPEWE | frame_depth=1 | locked_WQ=3
+  gag  HXB2 720..746    | SQNYPIVQN | frame_depth=1 | locked_WQ=2
+  gag  HXB2 906..932    | VGGHQAAMQ | frame_depth=1 | locked_WQ=2
+  gag  HXB2 909..935    | GGHQAAMQM | frame_depth=1 | locked_WQ=2
+  gag  HXB2 912..938    | GHQAAMQML | frame_depth=1 | locked_WQ=2
+  gag  HXB2 915..941    | HQAAMQMLK | frame_depth=1 | locked_WQ=2
+  pol  HXB2 2159..2185  | KQWPLTEEK | frame_depth=1 | locked_WQ=2
+  pol  HXB2 2162..2188  | QWPLTEEKI | frame_depth=1 | locked_WQ=2
+  pol  HXB2 2333..2359  | LNKRTQDFW | frame_depth=1 | locked_WQ=2
+  pol  HXB2 2336..2362  | NKRTQDFWE | frame_depth=1 | locked_WQ=2
+  pol  HXB2 2339..2365  | KRTQDFWEV | frame_depth=1 | locked_WQ=2
+[EXPORTED] Vaccine mRNA FASTA -> /Volumes/Мои документы/vich_clean_v34/results/track_H6_raw_cds_prototypes.fasta
+
+[TRACK H7] HIV-1 Clinical Stages & Host-Age Toric Coupling (Theorem H10)...
+
+====================================================================================================================
+TRACK H7 — HIV-1 CLINICAL STAGES & HOST-AGE TORIC COUPLING (6.1 s)
+====================================================================================================================
+[AGE EPIGENETIC CLOCK] HIV-1 5'/3'-LTR CpG O/E = 0.483 vs Coding Body = 0.173 (2.79x enrichment -> prime promoter methylation/latency lock!)
+[THM-H10 IMMUNOSENESCENCE NONLINEAR AMPLIFICATION — 2x Drop in Host Innate Dose (Young LD99.9 -> Old 0.5*LD99.9)]:
+  APOBEC3G                       (N=117) | Young S(5.73%)=1.00e-03 -> Old S(2.87%)=3.33e-02 | Escape Jump = 33.3x! (eta=-7.12)
+  Vif_Blockade_A3GF              (N=155) | Young S(4.36%)=1.00e-03 -> Old S(2.18%)=3.29e-02 | Escape Jump = 32.9x! (eta=-7.06)
+  CBE_C_to_T                     (N=194) | Young S(3.50%)=1.00e-03 -> Old S(1.75%)=3.26e-02 | Escape Jump = 32.6x! (eta=-7.03)
+  Dual_Strike_VifBlock_plus_CBE  (N=349) | Young S(1.96%)=1.00e-03 -> Old S(0.98%)=3.22e-02 | Escape Jump = 32.2x! (eta=-6.98)
+[THM-H10b FIXED-DOSE AGE-65+ RESCUE at eps=2.0%] S(A3G)=9.41e-02 (FAIL) -> S(VifBlock)=4.37e-02 -> S(CBE)=1.99e-02 -> S(Dual-Strike)=8.67e-04 (RESCUE = 108.5x; restores 3-log sterilization!)
+[LIVE NCBI CLINICAL STAGES (Real Complete Vector-Free HIV-1 Genomes)]:
+  Stage1_Acute_TF                (n=5) | A=36.4% | CpG=0.18 | GG=1.229 | TGG/kb=21.10 | PR2=53.6%
+  Stage2_Controller_LTNP         (n=4) | A=35.7% | CpG=0.21 | GG=1.197 | TGG/kb=21.75 | PR2=51.1%
+  Stage3_Hypermutated_Reservoir  (n=5) | A=38.5% | CpG=0.21 | GG=1.007 | TGG/kb=10.75 | PR2=51.9%
+
+[TRACK H8] All 24 Human T2T-CHM13v2.0 Chromosomes (chr1..chrY) | Mode: FULL_3.12Gb_NPZ (human_t2t_euch_ref_v2_8.npz) + 24x250kb Live Radar
+
+========================================================================================================================
+TRACK H8 — ALL 24 HUMAN T2T-CHM13v2.0 CHROMOSOMES ATLAS (FULL_3.12Gb_NPZ (human_t2t_euch_ref_v2_8.npz) + 24x250kb Live Radar, 13.3 s)
+========================================================================================================================
+Chr       GC%    CpG  PR2ok%  3600D% | HIV1_Wmp  HIV1_M2   HTLV1   HERVK | OOS SubC Z  HERVK Z  Null Z
+------------------------------------------------------------------------------------------------------------------------
+chr1    41.8%  0.233 100.00%   39.4% |   +0.306   -0.020  +0.270  +0.298 |      8.8s*     2.8s    3.4s
+chr2    40.2%  0.222 100.00%   34.6% |   +0.328   -0.018  +0.276  +0.304 |      8.2s*     2.8s    3.0s
+chr3    39.6%  0.208 100.00%   34.2% |   +0.330   -0.022  +0.276  +0.306 |      7.2s*     2.2s    3.9s
+chr4    38.1%  0.210 100.00%   34.0% |   +0.331   -0.026  +0.270  +0.299 |      7.5s*     2.6s    2.6s
+chr5    39.4%  0.213 100.00%   33.8% |   +0.332   -0.023  +0.275  +0.306 |      8.1s*     2.8s    3.6s
+chr6    39.5%  0.222 100.00%   34.9% |   +0.327   -0.021  +0.274  +0.302 |      6.8s*     2.3s    2.7s
+chr7    40.5%  0.237 100.00%   37.7% |   +0.316   -0.020  +0.271  +0.298 |      9.2s*     3.2s    2.8s
+chr8    40.1%  0.226 100.00%   34.9% |   +0.325   -0.022  +0.273  +0.303 |      8.1s*     2.6s    2.9s
+chr9    41.4%  0.239  99.99%   37.4% |   +0.316   -0.018  +0.273  +0.300 |      7.5s*     2.4s    2.6s
+chr10   41.6%  0.236 100.00%   37.5% |   +0.313   -0.020  +0.273  +0.302 |      7.6s*     2.6s    2.8s
+chr11   41.4%  0.222 100.00%   33.8% |   +0.328   -0.018  +0.280  +0.309 |      7.8s*     2.6s    3.1s
+chr12   40.8%  0.235 100.00%   40.3% |   +0.302   -0.025  +0.266  +0.292 |      8.4s*     2.8s    2.7s
+chr13   38.1%  0.216 100.00%   33.6% |   +0.332   -0.025  +0.270  +0.295 |      7.3s*     2.4s    3.0s
+chr14   40.5%  0.223  99.99%   34.3% |   +0.327   -0.020  +0.277  +0.308 |      8.2s*     2.9s    3.4s
+chr15   42.2%  0.239 100.00%   38.8% |   +0.308   -0.019  +0.274  +0.298 |      9.8s*     3.2s    2.9s
+chr16   44.8%  0.277  99.99%   46.4% |   +0.269   -0.019  +0.255  +0.274 |      7.5s*     2.6s    2.8s
+chr17   45.5%  0.290  99.95%   50.9% |   +0.254   -0.018  +0.232  +0.260 |      9.3s*     3.2s    2.6s
+chr18   39.8%  0.230  99.99%   34.5% |   +0.326   -0.023  +0.274  +0.302 |      7.5s*     2.6s    2.5s
+chr19   48.4%  0.328  99.96%   57.9% |   +0.213   -0.022  +0.227  +0.240 |      6.3s*     2.6s    3.0s
+chr20   44.1%  0.248  99.99%   39.1% |   +0.300   -0.017  +0.271  +0.298 |      7.9s*     2.8s    2.8s
+chr21   40.5%  0.252  99.98%   34.1% |   +0.328   -0.018  +0.276  +0.303 |      7.4s*     2.5s    2.8s
+chr22   47.3%  0.286  99.96%   45.5% |   +0.268   -0.014  +0.254  +0.273 |      8.6s*     2.8s    2.3s
+chrX    39.3%  0.205 100.00%   34.5% |   +0.335   -0.022  +0.270  +0.311 |      7.3s*     2.5s    2.8s
+chrY    40.1%  0.216  99.43%   36.2% |   +0.331   -0.009  +0.248  +0.308 |      7.9s*     2.9s    3.8s
+========================================================================================================================
+[24-CHR BLIND RADAR] OOS Subtype C (HXB2 template) = 24/24 HITs | Median Z: SubC=7.8s vs HERV-K=2.6s vs NULL=2.8s | AUC(vs HERV-K) = 1.0000 (p=6.20e-14)
+  [24-CHR TROPISM] GC_vs_3600D_share                               : rho_S = +0.806 (p = 1.99e-06)
+  [24-CHR TROPISM] GC_vs_cos_Wmp_HIV1M                             : rho_S = -0.878 (p = 1.69e-08)
+  [24-CHR TROPISM] GC_vs_cos_M2_HIV1M                              : rho_S = +0.557 (p = 4.74e-03)
+  [24-CHR TROPISM] GC_vs_cos_Wmp_HTLV1                             : rho_S = -0.316 (p = 1.33e-01)
+  [24-CHR TROPISM] CpG_vs_cos_Wmp_HIV1M                            : rho_S = -0.895 (p = 3.68e-09)
+  [24-CHR TROPISM] Hotspots_19_17_16_22_vs_Deserts_4_13_18_Y_3600D : med 0.486 vs 0.342 (r_rb=+1.000, p=2.86e-02)
+  [24-CHR TROPISM] Hotspots_vs_Deserts_cos_Wmp_HIV1M               : med 0.261 vs 0.331 (r_rb=-1.000, p=2.86e-02)
+
+[TRACK H9] Building Complete Lab-Grade In Silico mRNA Vaccine Blueprint (GenBank .gb + IVT DNA + Mature mRNA)...
+
+[NCBI MANIFEST] Verifying 36 vector-free complete genomes...
+[SAVED] 36/36 verified vector-free genomes -> /Volumes/Мои документы/vich_clean_v34/data/hiv_ncbi_manifest.json
+
+========================================================================================================================
+TRACK H9 — COMPLETE LAB-GRADE IN SILICO mRNA VACCINE BLUEPRINT (33.0 s)
+========================================================================================================================
+  [REAL HUMAN UTRs] 5'-UTR: HBA1 (NM_000558.5, 37 nt, CpG=0, TTTT=0) | 3'-UTR: HBB (NM_000518.5, 134 nt, CpG=1, TTTT=1)
+Construct                AA  mRNA  CpG  TTTT  Hom4  IVTforb    CAI   5pGC(R/N)  Hairpin(R/N)  BspQI
+------------------------------------------------------------------------------------------------------------------------
+ToricVax_H1_Mosaic      512  1825    0     0     0        0  0.866  42%/ 67%      50 / 54        OK
+ToricVax_H2_GagG2A      500  1789    0     0     0        0  0.890  53%/ 75%      52 / 57        OK
+ToricVax_H3_VifDetox    192   865    0     0     1        0  0.884  47%/ 53%      48 / 50        OK
+ToricVax_H4_LocksASP    293  1168    0     0     1        0  0.872  42%/ 67%      50 / 54        OK
+
+  [THM-V1 UNIVERSAL CODON-TORUS FEASIBILITY] 0-CpG+0-TTTT+0-AntiStp: 400/400 dipeptides & 8000/8000 tripeptides (100%!) | 0-Hom4: 399/400 (SOLE obstruction: ['WG'])
+  [THM-V1b/V2/V3 ToricVax_H1_Mosaic  ] Space=10^180.1 (1.17 b/cod) | Max Cryptic +1/+2 ORF: 511aa (Naive) ->  48aa (ToricVax Ambush, 96 stops!) | ZAP ||J||^2: 199.43 -> 0.0 (EXACT ZERO) | 24-chr Self-Hits=0
+  [THM-V1b/V2/V3 ToricVax_H2_GagG2A  ] Space=10^184.5 (1.23 b/cod) | Max Cryptic +1/+2 ORF: 499aa (Naive) ->  55aa (ToricVax Ambush, 118 stops!) | ZAP ||J||^2: 26.24 -> 0.0 (EXACT ZERO) | 24-chr Self-Hits=0
+  [THM-V1b/V2/V3 ToricVax_H3_VifDetox] Space=10^69.1 (1.20 b/cod) | Max Cryptic +1/+2 ORF: 191aa (Naive) ->  23aa (ToricVax Ambush, 52 stops!) | ZAP ||J||^2: 37.93 -> 0.0 (EXACT ZERO) | 24-chr Self-Hits=0
+  [THM-V1b/V2/V3 ToricVax_H4_LocksASP] Space=10^116.8 (1.32 b/cod) | Max Cryptic +1/+2 ORF: 292aa (Naive) ->  54aa (ToricVax Ambush, 66 stops!) | ZAP ||J||^2: 77.33 -> 0.0 (EXACT ZERO) | 24-chr Self-Hits=1
+  [THM-V4 OUT-OF-SAMPLE PAN-CLADE & LIVE CLINICAL 9-MER CTL COVERAGE — ToricVax_H1_Mosaic vs HXB2 Gag vs HXB2 Env]:
+    HIV1_GroupM_10_Subtypes      [IN-SAMPLE] (n=10): Mosaic = 100.0% (144.0/144) | Gag =  43.2% | Env =  33.3% (282.0/848)
+    HIV1_Groups_N_O_P_OOS        [OOS]       (n= 3): Mosaic =  51.4% ( 74.0/144) | Gag =  11.5% | Env =   3.5% ( 30.0/848)
+    SIVcpz_GreatApe_OOS          [OOS]       (n= 4): Mosaic =  49.0% ( 70.5/144) | Gag =  13.3% | Env =   6.0% ( 50.5/848)
+    Live_Acute_TF_Patients_OOS   [OOS]       (n= 5): Mosaic =  93.8% (135.0/144) | Gag =  32.6% | Env =  14.7% (124.4/848)
+    Live_Controllers_LTNP_OOS    [OOS]       (n= 4): Mosaic =  95.1% (137.0/144) | Gag =  51.7% | Env =  26.3% (223.0/848)
+    Live_Hypermutated_Res_OOS    [OOS]       (n= 5): Mosaic =  63.5% ( 91.4/144) | Gag =  37.1% | Env =  18.8% (159.8/848)
+  [PARETO SENSITIVITY SWEEP on ToricVax_H1_Mosaic — Proves Smooth Tradeoff, Zero Magic Constants]:
+    ambush_w= 0.0 -> CAI=0.891 | GC=57.6% | CpG=0 TTTT=0 Hom4=0 | AmbushStops= 45 | MaxCrypticORF=193 aa
+    ambush_w= 1.0 -> CAI=0.891 | GC=57.6% | CpG=0 TTTT=0 Hom4=0 | AmbushStops= 45 | MaxCrypticORF=193 aa
+    ambush_w= 2.5 -> CAI=0.888 | GC=57.4% | CpG=0 TTTT=0 Hom4=0 | AmbushStops= 47 | MaxCrypticORF=193 aa
+    ambush_w= 4.0 -> CAI=0.888 | GC=57.1% | CpG=0 TTTT=0 Hom4=0 | AmbushStops= 59 | MaxCrypticORF= 74 aa
+    ambush_w= 5.5 -> CAI=0.866 | GC=54.9% | CpG=0 TTTT=0 Hom4=0 | AmbushStops= 96 | MaxCrypticORF= 48 aa
+    ambush_w= 8.0 -> CAI=0.807 | GC=53.0% | CpG=0 TTTT=0 Hom4=0 | AmbushStops=126 | MaxCrypticORF= 47 aa
+    ambush_w=12.0 -> CAI=0.807 | GC=53.0% | CpG=0 TTTT=0 Hom4=0 | AmbushStops=126 | MaxCrypticORF= 47 aa
+  [2D PARETO ROBUSTNESS (u_w, ramp_gc_w) — Hard Invariants Strictly Preserved]:
+    u_w=2.0, ramp_gc_w=2.0 -> CAI=0.864 | U=18.7% | CpG=0 TTTT=0 Hom4=0 AntiStp=0 | 5pHairpin=50 | MaxCryptic=51 aa
+    u_w=3.5, ramp_gc_w=3.8 -> CAI=0.866 | U=17.9% | CpG=0 TTTT=0 Hom4=0 AntiStp=0 | 5pHairpin=50 | MaxCryptic=48 aa
+    u_w=5.0, ramp_gc_w=6.0 -> CAI=0.879 | U=15.8% | CpG=0 TTTT=0 Hom4=0 AntiStp=0 | 5pHairpin=50 | MaxCryptic=74 aa
+  [DEEP ELDERLY/MANUFACTURING QC] H1_Mosaic: dsRNA>=10bp=0, polyA=0, SD=0, maxGC60=68.3% | H2_GagG2A: dsRNA>=10bp=1, polyA=0, SD=0, maxGC60=70.0% | H3_VifDetox: dsRNA>=10bp=0, polyA=0, SD=0, maxGC60=63.3% | H4_LocksASP: dsRNA>=10bp=3, polyA=0, SD=0, maxGC60=61.7%
+  [HLA-I ANCHOR PROFILE (144 Mosaic 9-mers)] 21/144 (14.6%) match >=1 major supertype (A*02=10, Elite B*57/58=3, B*27=1)
+  [THM-V5 HUMAN SELF-MIMICRY AUDIT] Scanned 6,000,000 bp across 24 Human T2T chromosomes (6 frames): ToricVax_H1_Mosaic=0/504, ToricVax_H2_GagG2A=0/492, ToricVax_H3_VifDetox=0/184, ToricVax_H4_LocksASP=1/285
+  [EXPORTED BLUEPRINT FOLDER] -> /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/HIV1_ToricVax_v1_all_constructs.gb
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/ToricVax_H1_Mosaic.gb
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/ToricVax_H2_GagG2A.gb
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/ToricVax_H3_VifDetox.gb
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/ToricVax_H4_LocksASP.gb
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/HIV1_ToricVax_v1_IVT_DNA_templates.fasta
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/HIV1_ToricVax_v1_mature_mRNA.fasta
+    - /Volumes/Мои документы/vich_clean_v34/results/vaccine_blueprint/HIV1_ToricVax_v1_epitope_map.tsv
+
+========================================================================================================================
+[TRACK H10] FULL 3.12-Gb HUMAN T2T-CHM13v2.0 GENOME & COMPLETE REFSEQ PROTEOME AUDIT (Streaming, Zero-RNG)
+========================================================================================================================
+  [H10c PROTEOME] Scanning complete Human T2T-CHM13v2.0 RefSeq Proteome (GCF_009914755.1_T2T-CHM13v2.0_protein.faa.gz)...
+  [H10c DONE in 209.1 s] Scanned 130,857 human proteins (90,465,142 aa):
+    ToricVax_H1_Mosaic     | Exact 9-mer hits = 0/504 | Exact 8-mer hits = 2/505
+    ToricVax_H2_GagG2A     | Exact 9-mer hits = 0/492 | Exact 8-mer hits = 3/493
+    ToricVax_H3_VifDetox   | Exact 9-mer hits = 0/184 | Exact 8-mer hits = 2/185
+    ToricVax_H4_LocksASP   | Exact 9-mer hits = 0/285 | Exact 8-mer hits = 3/286
+
+  [H10a/b FULL 3.12-Gb DNA] Streaming GCF_009914755.1_T2T-CHM13v2.0_genomic.fna.gz (fast 6.23-Gb C-scan + cached 3.12-Gb tensors)...
+    [OK] chr1  (NC_060925.1) | 248,387,328 bp | cum_20mer_hits=3
+    [OK] chr2  (NC_060926.1) | 242,696,752 bp | cum_20mer_hits=6
+    [OK] chr3  (NC_060927.1) | 201,105,948 bp | cum_20mer_hits=7
+    [OK] chr4  (NC_060928.1) | 193,574,945 bp | cum_20mer_hits=7
+    [OK] chr5  (NC_060929.1) | 182,045,439 bp | cum_20mer_hits=7
+    [OK] chr6  (NC_060930.1) | 172,126,628 bp | cum_20mer_hits=7
+    [OK] chr7  (NC_060931.1) | 160,567,428 bp | cum_20mer_hits=7
+    [OK] chr8  (NC_060932.1) | 146,259,331 bp | cum_20mer_hits=7
+    [OK] chr9  (NC_060933.1) | 150,617,247 bp | cum_20mer_hits=7
+    [OK] chr10 (NC_060934.1) | 134,758,134 bp | cum_20mer_hits=7
+    [OK] chr11 (NC_060935.1) | 135,127,769 bp | cum_20mer_hits=7
+    [OK] chr12 (NC_060936.1) | 133,324,548 bp | cum_20mer_hits=7
+    [OK] chr13 (NC_060937.1) | 113,566,686 bp | cum_20mer_hits=7
+    [OK] chr14 (NC_060938.1) | 101,161,492 bp | cum_20mer_hits=7
+    [OK] chr15 (NC_060939.1) |  99,753,195 bp | cum_20mer_hits=10
+    [OK] chr16 (NC_060940.1) |  96,330,374 bp | cum_20mer_hits=10
+    [OK] chr17 (NC_060941.1) |  84,276,897 bp | cum_20mer_hits=10
+    [OK] chr18 (NC_060942.1) |  80,542,538 bp | cum_20mer_hits=10
+    [OK] chr19 (NC_060943.1) |  61,707,364 bp | cum_20mer_hits=10
+    [OK] chr20 (NC_060944.1) |  66,210,255 bp | cum_20mer_hits=10
+    [OK] chr21 (NC_060945.1) |  45,090,682 bp | cum_20mer_hits=10
+    [OK] chr22 (NC_060946.1) |  51,324,926 bp | cum_20mer_hits=10
+    [OK] chrX  (NC_060947.1) | 154,259,566 bp | cum_20mer_hits=17
+    [OK] chrY  (NC_060948.1) |  62,460,029 bp | cum_20mer_hits=17
+
+========================================================================================================================
+TRACK H10 SUMMARY — COMPLETE 3.12-Gb HUMAN T2T-CHM13v2.0 DNA & PROTEOME (1118.5 s)
+========================================================================================================================
+  [H10a 6.23-Gb dsDNA CRISPR OFF-TARGET AUDIT] Tested all 63 exact Pan-HIV-1 M 20-mers across 3,117,275,501 bp (both strands = 6,234,551,002 bp):
+    TOTAL EXACT 20-MER OFF-TARGET HITS IN ENTIRE HUMAN GENOME = 17
+    Island 4582..4604   (pol+vif   ,  4 20-mers): Human 3.12-Gb hits = 0
+    Island 4499..4521   (pol       ,  4 20-mers): Human 3.12-Gb hits = 0
+    Island 1921..1941   (pol       ,  2 20-mers): Human 3.12-Gb hits = 1
+    Island 1620..1641   (gag+pol   ,  3 20-mers): Human 3.12-Gb hits = 0
+    Island 3719..3738   (pol       ,  1 20-mers): Human 3.12-Gb hits = 0
+    Island 8610..8635   (nef       ,  7 20-mers): Human 3.12-Gb hits = 11
+    Island 4327..4346   (pol       ,  1 20-mers): Human 3.12-Gb hits = 5
+    Island 307..353     (gag       , 28 20-mers): Human 3.12-Gb hits = 0
+    Island 1874..1902   (pol       , 10 20-mers): Human 3.12-Gb hits = 0
+    Island 1363..1384   (gag       ,  3 20-mers): Human 3.12-Gb hits = 0
+  [H10b UNFILTERED FULL 3.12-Gb 24-CHR THEOREM H11 VERIFICATION]:
+    GC_vs_3600D_share                               : rho_S = +0.444 (p = 2.96e-02)
+    GC_vs_cos_Wmp_HIV1M                             : rho_S = -0.506 (p = 1.16e-02)
+    CpG_vs_cos_Wmp_HIV1M                            : rho_S = -0.944 (p = 4.22e-12)
+    Hotspots_19_17_16_22_vs_Deserts_4_13_18_Y_3600D : med 0.605 vs 0.466 (r_rb=+0.375, p=4.86e-01)
+    Hotspots_vs_Deserts_cos_Wmp_HIV1M               : med 0.188 vs 0.255 (r_rb=-0.500, p=3.43e-01)
+
+[NCBI MANIFEST] Verifying 36 vector-free complete genomes...
+[SAVED] 36/36 verified vector-free genomes -> /Volumes/Мои документы/vich_clean_v34/data/hiv_ncbi_manifest.json
+
+[TRACK H11] LTR Architecture, 12-nt Perez Resonance, Mirror ASP, Ribosome Programmer, Congo Chimera & 4-Lock Audit...
+
+========================================================================================================================
+TRACK H11 — LTR PROMOTERS, 12-NT PEREZ RESONANCE, MIRROR ASP, CONGO CHIMERA & 4-LOCK AUDIT (99.6 s)
+========================================================================================================================
+[H11a LTR TERMINI vs BODY]:
+  HIV1_LTR_Termini     | A=22.1% GC=55.3% CpG=0.483 | PR2= 56.1% | cos(W_-+, RB1)=+0.095 | 9-mer MH=60.1%
+  HIV1_Coding_Body     | A=36.5% GC=41.3% CpG=0.173 | PR2= 52.1% | cos(W_-+, RB1)=+0.278 | 9-mer MH=78.7%
+  Human_RB1_Ref_10kb   | A=28.8% GC=42.0% CpG=0.459 | PR2= 62.7% | cos(W_-+, RB1)=+0.609 | 9-mer MH=100.0%
+[H11b 12-NT RESONANCE (Perez 2017)] HIV-1 M d=12: A_ac=+11.42 (> d=3 +9.68!), PR2_ok=49.0% (sole inversion) | AA dip d=10 (-0.78) vs peak d=12-13 (+2.82/+3.16)
+[H11c MIRROR GENE ASP] HIV-1 M homologous=10/10 (>=150aa: 9/10) vs Non-M=0/14 (p=3.09e-04) | non-RRE AntiStops=[0, 8, 8] (P0=2.73e-03) | Env569@7475 inside ASP=True
+[H11e CONGO CHIMERA & ANTI-A% CONTROL] Plasmodium_falc: A=40.2% (>HIV-1!), cos(W_--)=-0.089, 7aa/10kaa=0.08 (IMMUNE TO AT-BIAS!)
+  [CONGO 3-PIECE CHIMERA SEAM (HXB2 7-aa / 15-mer DNA)]: pol(RCM=156 vs GSN=78) -> env(MUS/GSN=22/15 vs RCM=4) -> nef/3'-PPT DNA15(RCM/DRL=20/20 vs GSN=0)
+  [53-GENOME HUMANIZATION & PANDEMIC LOCKS (Zero-RNG Fisher 2x2, incl. 9 Live OOS Patients)]:
+    Gag278==S        | All HIV-1 (M+ONP+Live): 22/22 (Live OOS 9/9) vs Ape+Monkey SIV+HIV2 :  1/21 | p = 2.19e-11 (q_BH=1.09e-10)
+    Pol271==V        | Pandemic HIV-1 M+Live : 19/19 (Live OOS 9/9) vs Non-M+All SIV+HIV2  :  5/24 | p = 5.37e-08 (q_BH=8.94e-08)
+    Env246==Q        | Pandemic HIV-1 M+Live : 19/19 (Live OOS 9/9) vs All Ape+Monkey SIV  :  1/17 | p = 2.33e-09 (q_BH=5.82e-09)
+    Env569==T        | Pandemic HIV-1 M+Live : 19/19 (Live OOS 9/9) vs Non-M+Ape/Monkey SIV: 10/20 | p = 4.36e-04 (q_BH=5.45e-04)
+    Homologous_ASP   | Pandemic HIV-1 M+Live : 19/19 (Live OOS 9/9) vs Non-M+All SIV+HIV2  : 14/24 | p = 1.07e-03 (q_BH=1.07e-03)
+
+[H11b-DEEP OOS & MECHANISM OF 12-NT PEREZ RESONANCE]:
+  Live OOS 9 patients pool: d=12 A_ac=+11.04 (> d=3 +10.64), PR2=50.2% | AA dip d=10 (-1.02) vs d=12 (+3.44)
+  Per-patient OOS (n=9): AA(d=12)>AA(d=10) in 9/9 (MW p=4.11e-05) | PR2(d=12)<med in 8/9 (MW p=1.85e-03)
+  SIV_ape pool: d=12 A_ac=+9.81, PR2=67.2%, AA(10)=-1.29, AA(12)=+3.62
+  HIV-1 O/N/P pool: d=12 A_ac=+9.38, PR2=49.9%, AA(10)=-0.17, AA(12)=+3.23
+  HXB2 9-gene CDS d=12 Decomposition: Obs=+11.82 = Protein-Forced Null (+7.40) + Synonymous Excess (+4.42)
+  By Codon Position (Obs vs Protein-Null): Pos1=+11.78 (+8.01) | Pos2=+10.40 (+11.01) | Pos3(wobble)=+10.29 (+0.39)
+  By Gene (HXB2 Obs A_ac@d=12 | Protein-Null | SynExcess | Pos1 / Pos2 / Pos3):
+    gag  ( 500 cod): Obs= +7.72 | ProtNull= +7.65 | SynEx= +0.07 | Pos1/2/3 =  +5.28 / +12.10 /  +1.35
+    pol  (1001 cod): Obs= +7.68 | ProtNull= +3.52 | SynEx= +4.16 | Pos1/2/3 =  +4.99 /  +2.90 /  +6.02
+    vif  ( 192 cod): Obs= +4.35 | ProtNull= -0.49 | SynEx= +4.84 | Pos1/2/3 = -17.10 /  -2.91 / +30.65
+    vpr  (  96 cod): Obs=+27.53 | ProtNull=+14.03 | SynEx=+13.50 | Pos1/2/3 = +17.44 / +37.03 / +26.74
+    tat  (  86 cod): Obs=+27.45 | ProtNull= +9.44 | SynEx=+18.01 | Pos1/2/3 = +30.55 / +12.46 / +37.45
+    rev  ( 116 cod): Obs=+26.76 | ProtNull=+15.39 | SynEx=+11.37 | Pos1/2/3 = +26.62 / +26.80 / +25.03
+    vpu  (  82 cod): Obs=+81.64 | ProtNull=+28.11 | SynEx=+53.52 | Pos1/2/3 = +67.23 / +69.04 / +71.05
+    env  ( 856 cod): Obs= +8.87 | ProtNull= +7.02 | SynEx= +1.85 | Pos1/2/3 = +13.69 /  +8.68 /  +0.48
+    nef  ( 206 cod): Obs= +2.18 | ProtNull= +9.04 | SynEx= -6.86 | Pos1/2/3 = +20.39 /  +4.90 / -21.62
+
+[H11e-BLIND WHOLE-PROTEOME HUMANIZATION LOCK DISCOVERY (0 Pre-Selection, Full BH-FDR)]:
+  Tested 873 anchored HIV-1 sites across all 9 genes (Discovery: 10 HIV-1 M vs 17 SIV; Validation: 9 Held-Out Live OOS):
+  Whole-Proteome BH-FDR q < 0.05 enriched in M: 147 sites (118 fixed 100% in Held-Out OOS)
+  Convergent across independent HIV-1 O/N/P jumps (OOS 9/9): >=2/3 ONP = 73 sites | 3/3 ONP (100% all HIV-1) = 47 sites
+    gag:204:T    | M=10/10 vs SIV= 0/13 | p=8.74e-07 q_BH=3.79e-04 | OOS=9/9 (p_oos=2.01e-06) | ONP=0/3 | MLKETINEE
+    pol:181:E    | M=10/10 vs SIV= 1/17 | p=1.30e-06 q_BH=3.79e-04 | OOS=9/9 (p_oos=3.20e-06) | ONP=0/3 | WPLTEEKIK
+    pol:832:S    | M=10/10 vs SIV= 1/17 | p=1.30e-06 q_BH=3.79e-04 | OOS=8/9 (p_oos=4.93e-05) | ONP=1/3 | TDNGSNFTG
+    pol:645:E    | M=10/10 vs SIV= 1/14 | p=5.61e-06 q_BH=1.22e-03 | OOS=7/9 (p_oos=1.05e-03) | ONP=0/3 | DSGLEVNIV
+    pol:185:K    | M=10/10 vs SIV= 1/13 | p=9.61e-06 q_BH=1.55e-03 | OOS=9/9 (p_oos=2.01e-05) | ONP=0/3 | EEKIKALVE
+    pol:623:T    | M=10/10 vs SIV= 0/10 | p=1.08e-05 q_BH=1.55e-03 | OOS=6/9 (p_oos=3.10e-03) | ONP=0/2 | VVTLTDTTN
+    pol:953:K    | M=10/10 vs SIV= 2/16 | p=1.24e-05 q_BH=1.55e-03 | OOS=9/9 (p_oos=2.69e-05) | ONP=1/3 | KGPAKLLWK
+    gag:398:E    | M=10/10 vs SIV= 2/15 | p=2.02e-05 q_BH=2.20e-03 | OOS=9/9 (p_oos=4.21e-05) | ONP=2/3 | NCGKEGHTA
+    pol:763:M    | M= 9/10 vs SIV= 1/16 | p=3.03e-05 q_BH=2.70e-03 | OOS=4/9 (p_oos=4.03e-02) | ONP=2/3 | KGEAMHGQV
+    env:225:I    | M=10/10 vs SIV= 1/12 | p=3.40e-05 q_BH=2.70e-03 | OOS=9/9 (p_oos=3.40e-05) | ONP=2/3 | AGFAILKCN
+    vpu:12:L     | M= 9/10 vs SIV= 0/11 | p=3.40e-05 q_BH=2.70e-03 | OOS=5/9 (p_oos=8.13e-03) | ONP=0/2 | AIVALVVAI
+    pol:429:V    | M= 9/10 vs SIV= 1/15 | p=4.62e-05 q_BH=3.10e-03 | OOS=9/9 (p_oos=7.65e-06) | ONP=1/3 | PGIKVRQLC
+    pol:758:L    | M= 9/10 vs SIV= 1/15 | p=4.62e-05 q_BH=3.10e-03 | OOS=8/9 (p_oos=1.04e-04) | ONP=1/3 | DKCQLKGEA
+    gag:495:N    | M=10/10 vs SIV= 2/14 | p=6.73e-05 q_BH=4.20e-03 | OOS=6/9 (p_oos=2.28e-02) | ONP=1/3 | SLFGNDPSS
+    pol:927:Q    | M=10/10 vs SIV= 2/12 | p=1.04e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=2.21e-04) | ONP=2/3 | TKELQKQIT
+    gag:347:M    | M=10/10 vs SIV= 3/16 | p=1.08e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=1.08e-04) | ONP=3/3 | LEEMMTACQ
+    pol:271:V    | M=10/10 vs SIV= 3/15 | p=1.08e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=3.37e-04) | ONP=0/3 | AYFSVPLDE
+    pol:603:T    | M=10/10 vs SIV= 3/15 | p=1.08e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=3.37e-04) | ONP=3/3 | ANRETKLGK
+    pol:808:Q    | M=10/10 vs SIV= 3/16 | p=1.08e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=1.08e-04) | ONP=2/3 | AETGQETAY
+    env:594:G    | M=10/10 vs SIV= 3/15 | p=1.08e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=3.37e-04) | ONP=1/3 | QQLLGIWGC
+  Convergent 3/3 O/N/P + 9/9 OOS Blind Locks (All 4 Independent HIV-1 Humanizations):
+    gag:347:M    | M=10/10 vs SIV=3/16 | q_BH=4.33e-03 | OOS=9/9 (p_oos=1.08e-04) | ONP=3/3 | LEEMMTACQ
+    pol:603:T    | M=10/10 vs SIV=3/15 | q_BH=4.33e-03 | OOS=9/9 (p_oos=3.37e-04) | ONP=3/3 | ANRETKLGK
+    env:600:G    | M=10/10 vs SIV=3/15 | q_BH=4.33e-03 | OOS=9/9 (p_oos=3.37e-04) | ONP=3/3 | WGCSGKLIC
+    gag:294:R    | M=10/10 vs SIV=4/17 | q_BH=4.76e-03 | OOS=9/9 (p_oos=4.58e-04) | ONP=3/3 | KEPFRDYVD
+    pol:107:F    | M=10/10 vs SIV=4/16 | q_BH=5.68e-03 | OOS=9/9 (p_oos=4.58e-04) | ONP=3/3 | GIGGFIKVR
+    pol:341:Y    | M=10/10 vs SIV=5/17 | q_BH=7.76e-03 | OOS=9/9 (p_oos=7.11e-04) | ONP=3/3 | MDDLYVGSD
+    pol:466:P    | M=10/10 vs SIV=3/13 | q_BH=7.76e-03 | OOS=9/9 (p_oos=4.62e-04) | ONP=3/3 | ILKEPVHGV
+    nef:78:P     | M=10/10 vs SIV=3/13 | q_BH=7.76e-03 | OOS=9/9 (p_oos=4.62e-04) | ONP=3/3 | VPLRPMTYK
+    pol:258:S    | M=10/10 vs SIV=3/12 | q_BH=8.97e-03 | OOS=9/9 (p_oos=1.12e-03) | ONP=3/3 | KKKKSVTVL
+    pol:292:T    | M=10/10 vs SIV=3/12 | q_BH=8.97e-03 | OOS=9/9 (p_oos=1.12e-03) | ONP=3/3 | INNETPGIR
+    pol:374:H    | M=10/10 vs SIV=3/12 | q_BH=8.97e-03 | OOS=9/9 (p_oos=1.12e-03) | ONP=3/3 | PDKKHQKEP
+    pol:769:C    | M=10/10 vs SIV=3/12 | q_BH=8.97e-03 | OOS=9/9 (p_oos=1.12e-03) | ONP=3/3 | GQVDCSPGI
+    pol:264:V    | M=10/10 vs SIV=4/15 | q_BH=9.70e-03 | OOS=9/9 (p_oos=5.89e-04) | ONP=3/3 | TVLDVGDAY
+    gag:419:E    | M=10/10 vs SIV=4/14 | q_BH=9.70e-03 | OOS=9/9 (p_oos=1.60e-03) | ONP=3/3 | KCGKEGHQM
+    env:528:S    | M=9/9 vs SIV=4/15 | q_BH=9.70e-03 | OOS=9/9 (p_oos=5.89e-04) | ONP=3/3 | GAAGSTMGA
+    env:259:L    | M=10/10 vs SIV=2/10 | q_BH=1.00e-02 | OOS=9/9 (p_oos=7.14e-04) | ONP=3/3 | VSTQLLLNG
+    gag:362:V    | M=10/10 vs SIV=5/16 | q_BH=1.00e-02 | OOS=9/9 (p_oos=1.01e-03) | ONP=3/3 | HKARVLAEA
+    pol:561:A    | M=10/10 vs SIV=5/16 | q_BH=1.00e-02 | OOS=9/9 (p_oos=1.01e-03) | ONP=3/3 | EYWQATWIP
+    pol:982:R    | M=9/10 vs SIV=3/15 | q_BH=1.32e-02 | OOS=9/9 (p_oos=3.37e-04) | ONP=3/3 | AKIIRDYGK
+    pol:241:W    | M=10/10 vs SIV=6/17 | q_BH=1.32e-02 | OOS=9/9 (p_oos=2.41e-03) | ONP=3/3 | TQDFWEVQL
+    rev:45:W     | M=10/10 vs SIV=6/17 | q_BH=1.32e-02 | OOS=9/9 (p_oos=2.41e-03) | ONP=3/3 | RRRRWRERQ
+    env:39:Y     | M=10/10 vs SIV=6/17 | q_BH=1.32e-02 | OOS=9/9 (p_oos=2.41e-03) | ONP=3/3 | WVTVYYGVP
+    pol:100:M    | M=10/10 vs SIV=4/13 | q_BH=1.79e-02 | OOS=9/9 (p_oos=1.67e-03) | ONP=3/3 | WKPKMIGGI
+    pol:381:L    | M=10/10 vs SIV=4/13 | q_BH=1.79e-02 | OOS=9/9 (p_oos=1.67e-03) | ONP=3/3 | EPPFLWMGY
+    pol:942:D    | M=10/10 vs SIV=4/13 | q_BH=1.79e-02 | OOS=9/9 (p_oos=1.67e-03) | ONP=3/3 | VYYRDSRNP
+    pol:577:K    | M=10/10 vs SIV=4/12 | q_BH=1.80e-02 | OOS=9/9 (p_oos=4.60e-03) | ONP=3/3 | PPLVKLWYQ
+    env:559:I    | M=10/10 vs SIV=4/12 | q_BH=1.80e-02 | OOS=9/9 (p_oos=4.60e-03) | ONP=3/3 | LLRAIEAQQ
+    gag:414:W    | M=10/10 vs SIV=5/14 | q_BH=1.96e-02 | OOS=9/9 (p_oos=2.61e-03) | ONP=3/3 | KKGCWKCGK
+    gag:422:Q    | M=10/10 vs SIV=5/14 | q_BH=1.96e-02 | OOS=9/9 (p_oos=2.61e-03) | ONP=3/3 | KEGHQMKDC
+    pol:890:Q    | M=10/10 vs SIV=5/14 | q_BH=1.96e-02 | OOS=9/9 (p_oos=2.61e-03) | ONP=3/3 | KTAVQMAVF
+    nef:129:P    | M=10/10 vs SIV=6/16 | q_BH=2.35e-02 | OOS=9/9 (p_oos=2.79e-03) | ONP=3/3 | QNYTPGPGV
+    pol:295:I    | M=10/10 vs SIV=5/13 | q_BH=2.36e-02 | OOS=9/9 (p_oos=5.52e-03) | ONP=3/3 | ETPGIRYQY
+    pol:390:D    | M=10/10 vs SIV=6/15 | q_BH=2.36e-02 | OOS=9/9 (p_oos=6.82e-03) | ONP=3/3 | ELHPDKWTV
+    gag:24:G     | M=10/10 vs SIV=7/17 | q_BH=2.50e-02 | OOS=9/9 (p_oos=3.89e-03) | ONP=3/3 | RLRPGGKKK
+    pol:602:E    | M=9/10 vs SIV=4/15 | q_BH=2.79e-02 | OOS=9/9 (p_oos=5.89e-04) | ONP=3/3 | AANRETKLG
+    gag:271:N    | M=10/10 vs SIV=4/11 | q_BH=2.79e-02 | OOS=9/9 (p_oos=4.72e-03) | ONP=3/3 | ILGLNKIVR
+    pol:894:F    | M=10/10 vs SIV=4/11 | q_BH=2.79e-02 | OOS=9/9 (p_oos=4.72e-03) | ONP=3/3 | QMAVFIHNF
+    pol:228:V    | M=10/10 vs SIV=7/16 | q_BH=2.79e-02 | OOS=9/9 (p_oos=7.79e-03) | ONP=3/3 | WRKLVDFRE
+    rev:46:R     | M=10/10 vs SIV=7/16 | q_BH=2.79e-02 | OOS=9/9 (p_oos=7.79e-03) | ONP=3/3 | RRRWRERQR
+    env:529:T    | M=9/9 vs SIV=7/17 | q_BH=2.79e-02 | OOS=9/9 (p_oos=3.89e-03) | ONP=3/3 | AAGSTMGAA
+    pol:496:Q    | M=9/9 vs SIV=4/11 | q_BH=3.26e-02 | OOS=9/9 (p_oos=4.72e-03) | ONP=3/3 | YQIYQEPFK
+    gag:163:A    | M=8/10 vs SIV=3/15 | q_BH=3.50e-02 | OOS=9/9 (p_oos=3.37e-04) | ONP=3/3 | VEEKAFSPE
+    gag:169:I    | M=10/10 vs SIV=5/12 | q_BH=3.56e-02 | OOS=9/9 (p_oos=7.12e-03) | ONP=3/3 | SPEVIPMFS
+    pol:291:E    | M=10/10 vs SIV=5/12 | q_BH=3.56e-02 | OOS=9/9 (p_oos=7.12e-03) | ONP=3/3 | SINNETPGI
+    pol:743:P    | M=9/9 vs SIV=5/13 | q_BH=3.62e-02 | OOS=9/9 (p_oos=5.52e-03) | ONP=3/3 | FNLPPVVAK
+    nef:84:A     | M=10/10 vs SIV=6/13 | q_BH=4.55e-02 | OOS=9/9 (p_oos=1.67e-02) | ONP=3/3 | TYKAAVDLS
+    pol:759:K    | M=10/10 vs SIV=7/15 | q_BH=4.55e-02 | OOS=9/9 (p_oos=9.50e-03) | ONP=3/3 | KCQLKGEAM
+  Blind Whole-Proteome Lookup of Our 4 Known Locks:
+    Gag278   -> below strict 8-aa flank coverage cutoff (uses wider anchor in H11e)
+    Pol271   -> pol:271:V    | M=10/10 vs SIV=3/15 | p=1.08e-04 q_BH=4.33e-03 | OOS=9/9 (p_oos=3.37e-04) | ONP=0/3 | AYFSVPLDE
+    Env246   -> below strict 8-aa flank coverage cutoff (uses wider anchor in H11e)
+    Env569   -> env:569:T    | M=10/10 vs SIV=4/14 | p=5.82e-04 q_BH=9.70e-03 | OOS=9/9 (p_oos=1.60e-03) | ONP=0/3 | LLQLTVWGI
+
+================================================================================================
+[ALL DONE] Standalone HIV Torus Project completed in: /Volumes/Мои документы/vich_clean_v34
+  Full Run Log  : /Volumes/Мои документы/vich_clean_v34/results/HIV_TORUS_FULL_LOG.txt
+  Master Report : /Volumes/Мои документы/vich_clean_v34/results/HIV_TORUS_MASTER_REPORT.md
+  SHA-256 Proof : /Volumes/Мои документы/vich_clean_v34/results/verification_receipt.json
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H1_lentivirus_atlas.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H2_hxb2_microscope.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H3_lethal_mutagenesis.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H4_kill_vectors_and_radar.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H5_adversarial_radar_and_escape.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H6_vaccine_age_t2t24.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H7_vaccine_blueprint.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H8_full_human_3Gb_and_cryptic.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H9_integration_mimicry_and_asp.png
+  Figure (300d) : /Volumes/Мои документы/vich_clean_v34/results/figures/fig_H10_congo_chimera_and_locks.png
+================================================================================================

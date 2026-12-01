@@ -1,0 +1,1214 @@
+{
+  "version": "3.7.0",
+  "n_group_M_subtypes": 10,
+  "judo_trap_H5_tests": {
+    "A_frac_vs_SpCas9_NGG_per_kb": {
+      "n": 36,
+      "rho": -0.6996138996138996,
+      "p_twosided": 2.0551280833588205e-06
+    },
+    "A_frac_vs_Cas12a_TTTV_per_kb": {
+      "n": 36,
+      "rho": 0.555984555984556,
+      "p_twosided": 0.00043049804150687755
+    },
+    "A_frac_vs_Cas12a_over_Cas9": {
+      "n": 36,
+      "rho": 0.5969111969111969,
+      "p_twosided": 0.0001216222397547598
+    },
+    "A_frac_vs_CAA_share_of_Gln": {
+      "n": 36,
+      "rho": 0.08082368082368083,
+      "p_twosided": 0.6393587567697459
+    },
+    "A_frac_vs_TGGA_share_of_TGG": {
+      "n": 36,
+      "rho": 0.693951093951094,
+      "p_twosided": 2.686943661830211e-06
+    },
+    "AG_GG_vs_Cas12a_over_Cas9": {
+      "n": 36,
+      "rho": -0.11685971685971686,
+      "p_twosided": 0.4972997614203286
+    },
+    "HIV1_M_vs_HTLV_HERV_Cas12a_over_Cas9": {
+      "n1": 10,
+      "n2": 5,
+      "median1": 0.3557720921792778,
+      "median2": 0.3734827264239029,
+      "rank_biserial_r": -0.12,
+      "p_twosided": 0.7678987678987679,
+      "method": "exact_dp"
+    }
+  },
+  "judo_trap_H5_genomes": [
+    {
+      "key": "HIV1_M_B_HXB2",
+      "clade": "hiv1_M",
+      "A_frac": 0.3563881930072977,
+      "AG_over_GG": 1.0564669926650367,
+      "valid_bp": 9181,
+      "cas9_NGG_CCN_per_kb": 109.13843807864068,
+      "cas12a_TTTV_BAAA_per_kb": 37.35976473151073,
+      "cas12a_over_cas9_ratio": 0.34231536926147704,
+      "cbe_CAA_CAG_CGA_per_kb": 57.07439276767237,
+      "caa_share_of_gln": 0.45233265720081134,
+      "tgg_per_kb": 21.893039973859057,
+      "tgga_share_of_tgg": 0.3880597014925373,
+      "tggg_share_of_tgg": 0.2885572139303483
+    },
+    {
+      "key": "HIV1_M_B_LAI",
+      "clade": "hiv1_M",
+      "A_frac": 0.3563766388557807,
+      "AG_over_GG": 1.0446053651370204,
+      "valid_bp": 9229,
+      "cas9_NGG_CCN_per_kb": 109.54599631596056,
+      "cas12a_TTTV_BAAA_per_kb": 37.70722721855022,
+      "cas12a_over_cas9_ratio": 0.34421364985163205,
+      "cbe_CAA_CAG_CGA_per_kb": 57.969444143460834,
+      "caa_share_of_gln": 0.4523809523809524,
+      "tgg_per_kb": 22.21259074655976,
+      "tgga_share_of_tgg": 0.3804878048780488,
+      "tggg_share_of_tgg": 0.2975609756097561
+    },
+    {
+      "key": "HIV1_M_A1",
+      "clade": "hiv1_M",
+      "A_frac": 0.35500515995872034,
+      "AG_over_GG": 0.9708445140131186,
+      "valid_bp": 9690,
+      "cas9_NGG_CCN_per_kb": 110.42311661506709,
+      "cas12a_TTTV_BAAA_per_kb": 37.77089783281734,
+      "cas12a_over_cas9_ratio": 0.34205607476635513,
+      "cbe_CAA_CAG_CGA_per_kb": 57.68833849329206,
+      "caa_share_of_gln": 0.4497153700189753,
+      "tgg_per_kb": 23.116615067079465,
+      "tgga_share_of_tgg": 0.35267857142857145,
+      "tggg_share_of_tgg": 0.32142857142857145
+    },
+    {
+      "key": "HIV1_M_C",
+      "clade": "hiv1_M",
+      "A_frac": 0.3620861477134315,
+      "AG_over_GG": 0.9732611934446797,
+      "valid_bp": 9031,
+      "cas9_NGG_CCN_per_kb": 110.50824936330417,
+      "cas12a_TTTV_BAAA_per_kb": 41.523640792824715,
+      "cas12a_over_cas9_ratio": 0.375751503006012,
+      "cbe_CAA_CAG_CGA_per_kb": 57.69017827483113,
+      "caa_share_of_gln": 0.44171779141104295,
+      "tgg_per_kb": 20.81718525080279,
+      "tgga_share_of_tgg": 0.40425531914893614,
+      "tggg_share_of_tgg": 0.30319148936170215
+    },
+    {
+      "key": "HIV1_M_D",
+      "clade": "hiv1_M",
+      "A_frac": 0.3632301656495205,
+      "AG_over_GG": 1.0014114795195765,
+      "valid_bp": 9176,
+      "cas9_NGG_CCN_per_kb": 108.9799476896251,
+      "cas12a_TTTV_BAAA_per_kb": 40.97646033129904,
+      "cas12a_over_cas9_ratio": 0.376,
+      "cbe_CAA_CAG_CGA_per_kb": 58.086312118570184,
+      "caa_share_of_gln": 0.46123260437375746,
+      "tgg_per_kb": 21.687009590235398,
+      "tgga_share_of_tgg": 0.36180904522613067,
+      "tggg_share_of_tgg": 0.2964824120603015
+    },
+    {
+      "key": "HIV1_M_F1",
+      "clade": "hiv1_M",
+      "A_frac": 0.35864315399303603,
+      "AG_over_GG": 0.9378739340729875,
+      "valid_bp": 8903,
+      "cas9_NGG_CCN_per_kb": 114.45580141525328,
+      "cas12a_TTTV_BAAA_per_kb": 39.31259126137257,
+      "cas12a_over_cas9_ratio": 0.3434739941118744,
+      "cbe_CAA_CAG_CGA_per_kb": 58.070313377513195,
+      "caa_share_of_gln": 0.45824847250509165,
+      "tgg_per_kb": 20.33022576659553,
+      "tgga_share_of_tgg": 0.34806629834254144,
+      "tggg_share_of_tgg": 0.3259668508287293
+    },
+    {
+      "key": "HIV1_M_G",
+      "clade": "hiv1_M",
+      "A_frac": 0.3555166374781086,
+      "AG_over_GG": 0.9986727412797657,
+      "valid_bp": 9707,
+      "cas9_NGG_CCN_per_kb": 113.32028433089522,
+      "cas12a_TTTV_BAAA_per_kb": 39.353044194910886,
+      "cas12a_over_cas9_ratio": 0.3472727272727273,
+      "cbe_CAA_CAG_CGA_per_kb": 56.557123725146795,
+      "caa_share_of_gln": 0.42748091603053434,
+      "tgg_per_kb": 22.355001545276604,
+      "tgga_share_of_tgg": 0.37327188940092165,
+      "tggg_share_of_tgg": 0.3087557603686636
+    },
+    {
+      "key": "HIV1_M_H",
+      "clade": "hiv1_M",
+      "A_frac": 0.3643290999447819,
+      "AG_over_GG": 0.9781820205571461,
+      "valid_bp": 9055,
+      "cas9_NGG_CCN_per_kb": 108.44837106570955,
+      "cas12a_TTTV_BAAA_per_kb": 39.64660408614026,
+      "cas12a_over_cas9_ratio": 0.36558044806517315,
+      "cbe_CAA_CAG_CGA_per_kb": 58.310325786858094,
+      "caa_share_of_gln": 0.4402390438247012,
+      "tgg_per_kb": 21.31419105466593,
+      "tgga_share_of_tgg": 0.39896373056994816,
+      "tggg_share_of_tgg": 0.32124352331606215
+    },
+    {
+      "key": "HIV1_M_CRF01_AE",
+      "clade": "hiv1_M",
+      "A_frac": 0.3624904922307943,
+      "AG_over_GG": 1.0010888801322513,
+      "valid_bp": 9203,
+      "cas9_NGG_CCN_per_kb": 108.76887971313703,
+      "cas12a_TTTV_BAAA_per_kb": 40.530261871128985,
+      "cas12a_over_cas9_ratio": 0.37262737262737267,
+      "cbe_CAA_CAG_CGA_per_kb": 58.02455720960557,
+      "caa_share_of_gln": 0.4491017964071856,
+      "tgg_per_kb": 20.21080082581767,
+      "tgga_share_of_tgg": 0.34946236559139787,
+      "tggg_share_of_tgg": 0.3172043010752688
+    },
+    {
+      "key": "HIV1_M_CRF02_AG",
+      "clade": "hiv1_M",
+      "A_frac": 0.35854798391479187,
+      "AG_over_GG": 0.9853762503789025,
+      "valid_bp": 9201,
+      "cas9_NGG_CCN_per_kb": 108.90120639060972,
+      "cas12a_TTTV_BAAA_per_kb": 39.66960113031192,
+      "cas12a_over_cas9_ratio": 0.3642714570858283,
+      "cbe_CAA_CAG_CGA_per_kb": 56.62427996956852,
+      "caa_share_of_gln": 0.46558704453441296,
+      "tgg_per_kb": 21.954135420063036,
+      "tgga_share_of_tgg": 0.37623762376237624,
+      "tggg_share_of_tgg": 0.3217821782178218
+    },
+    {
+      "key": "HIV1_O_ANT70",
+      "clade": "hiv1_ONP",
+      "A_frac": 0.3521328958162428,
+      "AG_over_GG": 0.9598190818659998,
+      "valid_bp": 9752,
+      "cas9_NGG_CCN_per_kb": 116.69401148482362,
+      "cas12a_TTTV_BAAA_per_kb": 35.99261689909762,
+      "cas12a_over_cas9_ratio": 0.3084358523725835,
+      "cbe_CAA_CAG_CGA_per_kb": 55.1681706316653,
+      "caa_share_of_gln": 0.4367816091954023,
+      "tgg_per_kb": 20.406070549630844,
+      "tgga_share_of_tgg": 0.40703517587939697,
+      "tggg_share_of_tgg": 0.2814070351758794
+    },
+    {
+      "key": "HIV1_N_YBF30",
+      "clade": "hiv1_ONP",
+      "A_frac": 0.35602265301677194,
+      "AG_over_GG": 1.0293558366996247,
+      "valid_bp": 9182,
+      "cas9_NGG_CCN_per_kb": 108.90873448050533,
+      "cas12a_TTTV_BAAA_per_kb": 37.46460466129383,
+      "cas12a_over_cas9_ratio": 0.344,
+      "cbe_CAA_CAG_CGA_per_kb": 58.59289915051187,
+      "caa_share_of_gln": 0.4296724470134875,
+      "tgg_per_kb": 22.326290568503595,
+      "tgga_share_of_tgg": 0.33658536585365856,
+      "tggg_share_of_tgg": 0.3121951219512195
+    },
+    {
+      "key": "HIV1_P_RBF168",
+      "clade": "hiv1_ONP",
+      "A_frac": 0.3403973509933775,
+      "AG_over_GG": 1.0315349698746132,
+      "valid_bp": 9815,
+      "cas9_NGG_CCN_per_kb": 115.02801833927663,
+      "cas12a_TTTV_BAAA_per_kb": 34.335201222618444,
+      "cas12a_over_cas9_ratio": 0.29849424269264835,
+      "cbe_CAA_CAG_CGA_per_kb": 54.50840550178299,
+      "caa_share_of_gln": 0.38811881188118813,
+      "tgg_per_kb": 21.09016811003566,
+      "tgga_share_of_tgg": 0.3719806763285024,
+      "tggg_share_of_tgg": 0.3285024154589372
+    },
+    {
+      "key": "SIVcpz_Ptt_MB66",
+      "clade": "siv_ape",
+      "A_frac": 0.35879754336817155,
+      "AG_over_GG": 1.0297028293644483,
+      "valid_bp": 9281,
+      "cas9_NGG_CCN_per_kb": 105.59206982006249,
+      "cas12a_TTTV_BAAA_per_kb": 39.974140717595084,
+      "cas12a_over_cas9_ratio": 0.37857142857142856,
+      "cbe_CAA_CAG_CGA_per_kb": 55.70520418058398,
+      "caa_share_of_gln": 0.4473684210526316,
+      "tgg_per_kb": 19.717702833746362,
+      "tgga_share_of_tgg": 0.3825136612021858,
+      "tggg_share_of_tgg": 0.29508196721311475
+    },
+    {
+      "key": "SIVcpz_Ptt_GAB1",
+      "clade": "siv_ape",
+      "A_frac": 0.34155539700336357,
+      "AG_over_GG": 1.0021801106825425,
+      "valid_bp": 9811,
+      "cas9_NGG_CCN_per_kb": 114.87106309244726,
+      "cas12a_TTTV_BAAA_per_kb": 36.99928651513607,
+      "cas12a_over_cas9_ratio": 0.3220940550133096,
+      "cbe_CAA_CAG_CGA_per_kb": 57.58842115992254,
+      "caa_share_of_gln": 0.4359925788497217,
+      "tgg_per_kb": 22.219957190908165,
+      "tgga_share_of_tgg": 0.3532110091743119,
+      "tggg_share_of_tgg": 0.30275229357798167
+    },
+    {
+      "key": "SIVcpz_Pts_TAN1",
+      "clade": "siv_ape",
+      "A_frac": 0.35073986703838733,
+      "AG_over_GG": 0.9991684103224422,
+      "valid_bp": 9326,
+      "cas9_NGG_CCN_per_kb": 111.83787261419687,
+      "cas12a_TTTV_BAAA_per_kb": 39.030666952605614,
+      "cas12a_over_cas9_ratio": 0.34899328859060397,
+      "cbe_CAA_CAG_CGA_per_kb": 58.97490885695903,
+      "caa_share_of_gln": 0.4191729323308271,
+      "tgg_per_kb": 21.230967188505254,
+      "tgga_share_of_tgg": 0.3888888888888889,
+      "tggg_share_of_tgg": 0.2777777777777778
+    },
+    {
+      "key": "SIVgor_CP684",
+      "clade": "siv_ape",
+      "A_frac": 0.34695442594215603,
+      "AG_over_GG": 0.9975154602793389,
+      "valid_bp": 9128,
+      "cas9_NGG_CCN_per_kb": 115.90709903593338,
+      "cas12a_TTTV_BAAA_per_kb": 36.700262927256794,
+      "cas12a_over_cas9_ratio": 0.3166351606805293,
+      "cbe_CAA_CAG_CGA_per_kb": 60.80192813321648,
+      "caa_share_of_gln": 0.42395437262357416,
+      "tgg_per_kb": 19.829097283085012,
+      "tgga_share_of_tgg": 0.3756906077348066,
+      "tggg_share_of_tgg": 0.3149171270718232
+    },
+    {
+      "key": "HIV2_A_BEN",
+      "clade": "hiv2_smm",
+      "A_frac": 0.33844965730282844,
+      "AG_over_GG": 1.053425664377285,
+      "valid_bp": 10359,
+      "cas9_NGG_CCN_per_kb": 126.17047977604015,
+      "cas12a_TTTV_BAAA_per_kb": 31.85635679119606,
+      "cas12a_over_cas9_ratio": 0.252486610558531,
+      "cbe_CAA_CAG_CGA_per_kb": 59.368664929047206,
+      "caa_share_of_gln": 0.4504347826086956,
+      "tgg_per_kb": 20.368761463461723,
+      "tgga_share_of_tgg": 0.3127962085308057,
+      "tggg_share_of_tgg": 0.2843601895734597
+    },
+    {
+      "key": "HIV2_B_EHO",
+      "clade": "hiv2_smm",
+      "A_frac": 0.3379383634431456,
+      "AG_over_GG": 0.9976111334523394,
+      "valid_bp": 10351,
+      "cas9_NGG_CCN_per_kb": 127.0408656168486,
+      "cas12a_TTTV_BAAA_per_kb": 33.909767172253886,
+      "cas12a_over_cas9_ratio": 0.26692015209125475,
+      "cbe_CAA_CAG_CGA_per_kb": 59.511158342189155,
+      "caa_share_of_gln": 0.41695501730103807,
+      "tgg_per_kb": 20.09467684281712,
+      "tgga_share_of_tgg": 0.3076923076923077,
+      "tggg_share_of_tgg": 0.32211538461538464
+    },
+    {
+      "key": "SIVsmm_SL92b",
+      "clade": "hiv2_smm",
+      "A_frac": 0.3384999479871008,
+      "AG_over_GG": 1.0378275688662904,
+      "valid_bp": 9613,
+      "cas9_NGG_CCN_per_kb": 122.02226152085719,
+      "cas12a_TTTV_BAAA_per_kb": 32.45604910017685,
+      "cas12a_over_cas9_ratio": 0.2659846547314578,
+      "cbe_CAA_CAG_CGA_per_kb": 58.35847290127952,
+      "caa_share_of_gln": 0.42964352720450283,
+      "tgg_per_kb": 22.365546655570583,
+      "tgga_share_of_tgg": 0.3767441860465116,
+      "tggg_share_of_tgg": 0.26046511627906976
+    },
+    {
+      "key": "SIVmac239",
+      "clade": "hiv2_smm",
+      "A_frac": 0.33602278120550544,
+      "AG_over_GG": 1.004173616280182,
+      "valid_bp": 10535,
+      "cas9_NGG_CCN_per_kb": 117.98766018035121,
+      "cas12a_TTTV_BAAA_per_kb": 36.63977218794494,
+      "cas12a_over_cas9_ratio": 0.31053901850362026,
+      "cbe_CAA_CAG_CGA_per_kb": 54.579971523493114,
+      "caa_share_of_gln": 0.44525547445255476,
+      "tgg_per_kb": 22.4015187470337,
+      "tgga_share_of_tgg": 0.3559322033898305,
+      "tggg_share_of_tgg": 0.2584745762711864
+    },
+    {
+      "key": "SIVagm_ver",
+      "clade": "siv_monkey",
+      "A_frac": 0.337005091967162,
+      "AG_over_GG": 0.9678150703442087,
+      "valid_bp": 9623,
+      "cas9_NGG_CCN_per_kb": 122.20721188818456,
+      "cas12a_TTTV_BAAA_per_kb": 33.25366309882573,
+      "cas12a_over_cas9_ratio": 0.272108843537415,
+      "cbe_CAA_CAG_CGA_per_kb": 57.77823963420971,
+      "caa_share_of_gln": 0.45436507936507936,
+      "tgg_per_kb": 24.73241192975164,
+      "tgga_share_of_tgg": 0.35294117647058826,
+      "tggg_share_of_tgg": 0.28991596638655465
+    },
+    {
+      "key": "SIVagm_sab1",
+      "clade": "siv_monkey",
+      "A_frac": 0.32811877241929055,
+      "AG_over_GG": 1.0817323357114248,
+      "valid_bp": 10036,
+      "cas9_NGG_CCN_per_kb": 122.55878836189717,
+      "cas12a_TTTV_BAAA_per_kb": 35.173375846950975,
+      "cas12a_over_cas9_ratio": 0.2869918699186992,
+      "cbe_CAA_CAG_CGA_per_kb": 57.59266640095656,
+      "caa_share_of_gln": 0.4124087591240876,
+      "tgg_per_kb": 24.91032283778398,
+      "tgga_share_of_tgg": 0.324,
+      "tggg_share_of_tgg": 0.244
+    },
+    {
+      "key": "SIVmnd1_GB1",
+      "clade": "siv_monkey",
+      "A_frac": 0.360607704829083,
+      "AG_over_GG": 1.12480133999337,
+      "valid_bp": 9215,
+      "cas9_NGG_CCN_per_kb": 94.95387954422138,
+      "cas12a_TTTV_BAAA_per_kb": 39.71785132935432,
+      "cas12a_over_cas9_ratio": 0.4182857142857143,
+      "cbe_CAA_CAG_CGA_per_kb": 49.918610960390666,
+      "caa_share_of_gln": 0.40401785714285715,
+      "tgg_per_kb": 18.882257189365166,
+      "tgga_share_of_tgg": 0.39655172413793105,
+      "tggg_share_of_tgg": 0.22988505747126436
+    },
+    {
+      "key": "SIVsyk173",
+      "clade": "siv_monkey",
+      "A_frac": 0.3308325518391164,
+      "AG_over_GG": 0.9372618451595283,
+      "valid_bp": 9597,
+      "cas9_NGG_CCN_per_kb": 124.41387933729291,
+      "cas12a_TTTV_BAAA_per_kb": 35.21933937688861,
+      "cas12a_over_cas9_ratio": 0.2830820770519263,
+      "cbe_CAA_CAG_CGA_per_kb": 61.58174429509222,
+      "caa_share_of_gln": 0.48175182481751827,
+      "tgg_per_kb": 21.465041158695428,
+      "tgga_share_of_tgg": 0.3300970873786408,
+      "tggg_share_of_tgg": 0.2815533980582524
+    },
+    {
+      "key": "SIVcol_CGU1",
+      "clade": "siv_monkey",
+      "A_frac": 0.334211732355637,
+      "AG_over_GG": 1.1643298417442416,
+      "valid_bp": 8728,
+      "cas9_NGG_CCN_per_kb": 116.40696608615949,
+      "cas12a_TTTV_BAAA_per_kb": 35.174152153987166,
+      "cas12a_over_cas9_ratio": 0.3021653543307086,
+      "cbe_CAA_CAG_CGA_per_kb": 55.7974335472044,
+      "caa_share_of_gln": 0.42207792207792205,
+      "tgg_per_kb": 21.88359303391384,
+      "tgga_share_of_tgg": 0.3717277486910995,
+      "tggg_share_of_tgg": 0.2879581151832461
+    },
+    {
+      "key": "FIV_Petaluma",
+      "clade": "lenti_nonprimate",
+      "A_frac": 0.3769263246780663,
+      "AG_over_GG": 0.9460491055628026,
+      "valid_bp": 9474,
+      "cas9_NGG_CCN_per_kb": 88.13595102385476,
+      "cas12a_TTTV_BAAA_per_kb": 46.86510449651678,
+      "cas12a_over_cas9_ratio": 0.5317365269461077,
+      "cbe_CAA_CAG_CGA_per_kb": 45.91513616212793,
+      "caa_share_of_gln": 0.5725,
+      "tgg_per_kb": 20.160439096474562,
+      "tgga_share_of_tgg": 0.4293193717277487,
+      "tggg_share_of_tgg": 0.19895287958115182
+    },
+    {
+      "key": "BIV_R29",
+      "clade": "lenti_nonprimate",
+      "A_frac": 0.3182032539495402,
+      "AG_over_GG": 0.9382769769398756,
+      "valid_bp": 8482,
+      "cas9_NGG_CCN_per_kb": 128.38953077104458,
+      "cas12a_TTTV_BAAA_per_kb": 33.24687573685452,
+      "cas12a_over_cas9_ratio": 0.25895316804407714,
+      "cbe_CAA_CAG_CGA_per_kb": 51.520867719877394,
+      "caa_share_of_gln": 0.4263959390862944,
+      "tgg_per_kb": 22.16458382456968,
+      "tgga_share_of_tgg": 0.3191489361702128,
+      "tggg_share_of_tgg": 0.28191489361702127
+    },
+    {
+      "key": "EIAV",
+      "clade": "lenti_nonprimate",
+      "A_frac": 0.35542529010647206,
+      "AG_over_GG": 0.7911675609321481,
+      "valid_bp": 8359,
+      "cas9_NGG_CCN_per_kb": 98.45675320014355,
+      "cas12a_TTTV_BAAA_per_kb": 42.22993181002512,
+      "cas12a_over_cas9_ratio": 0.42891859052247877,
+      "cbe_CAA_CAG_CGA_per_kb": 46.895561670056225,
+      "caa_share_of_gln": 0.5706521739130435,
+      "tgg_per_kb": 21.414044742194044,
+      "tgga_share_of_tgg": 0.3407821229050279,
+      "tggg_share_of_tgg": 0.27932960893854747
+    },
+    {
+      "key": "Visna_Maedi",
+      "clade": "lenti_nonprimate",
+      "A_frac": 0.3715496631167138,
+      "AG_over_GG": 0.8761365625773809,
+      "valid_bp": 9202,
+      "cas9_NGG_CCN_per_kb": 114.9750054336014,
+      "cas12a_TTTV_BAAA_per_kb": 39.12193001521408,
+      "cas12a_over_cas9_ratio": 0.34026465028355385,
+      "cbe_CAA_CAG_CGA_per_kb": 51.18452510323843,
+      "caa_share_of_gln": 0.5524475524475524,
+      "tgg_per_kb": 23.907846120408607,
+      "tgga_share_of_tgg": 0.4090909090909091,
+      "tggg_share_of_tgg": 0.2909090909090909
+    },
+    {
+      "key": "CAEV",
+      "clade": "lenti_nonprimate",
+      "A_frac": 0.3815431494177821,
+      "AG_over_GG": 0.916404291418008,
+      "valid_bp": 9189,
+      "cas9_NGG_CCN_per_kb": 107.30220916312983,
+      "cas12a_TTTV_BAAA_per_kb": 41.24496680814017,
+      "cas12a_over_cas9_ratio": 0.3843813387423935,
+      "cbe_CAA_CAG_CGA_per_kb": 53.759930351507236,
+      "caa_share_of_gln": 0.5381263616557734,
+      "tgg_per_kb": 22.635760148003047,
+      "tgga_share_of_tgg": 0.4326923076923077,
+      "tggg_share_of_tgg": 0.24519230769230768
+    },
+    {
+      "key": "HTLV1",
+      "clade": "retro_ctrl",
+      "A_frac": 0.23227929940049372,
+      "AG_over_GG": 0.9368958130477117,
+      "valid_bp": 8507,
+      "cas9_NGG_CCN_per_kb": 186.1996003291407,
+      "cas12a_TTTV_BAAA_per_kb": 27.036558128599978,
+      "cas12a_over_cas9_ratio": 0.14520202020202022,
+      "cbe_CAA_CAG_CGA_per_kb": 52.66251322440343,
+      "caa_share_of_gln": 0.5,
+      "tgg_per_kb": 13.048078053367815,
+      "tgga_share_of_tgg": 0.34234234234234234,
+      "tggg_share_of_tgg": 0.21621621621621623
+    },
+    {
+      "key": "HTLV2",
+      "clade": "retro_ctrl",
+      "A_frac": 0.24240393208221628,
+      "AG_over_GG": 0.7257392443765015,
+      "valid_bp": 8952,
+      "cas9_NGG_CCN_per_kb": 198.1680071492404,
+      "cas12a_TTTV_BAAA_per_kb": 22.341376228775694,
+      "cas12a_over_cas9_ratio": 0.11273957158962797,
+      "cbe_CAA_CAG_CGA_per_kb": 54.84807864164433,
+      "caa_share_of_gln": 0.5501222493887531,
+      "tgg_per_kb": 14.075067024128687,
+      "tgga_share_of_tgg": 0.29365079365079366,
+      "tggg_share_of_tgg": 0.1984126984126984
+    },
+    {
+      "key": "PFV_Foamy",
+      "clade": "retro_ctrl",
+      "A_frac": 0.330237124301465,
+      "AG_over_GG": 0.9436608779175325,
+      "valid_bp": 13242,
+      "cas9_NGG_CCN_per_kb": 92.43316719528771,
+      "cas12a_TTTV_BAAA_per_kb": 42.516236218093944,
+      "cas12a_over_cas9_ratio": 0.459967320261438,
+      "cbe_CAA_CAG_CGA_per_kb": 43.95106479383779,
+      "caa_share_of_gln": 0.5841209829867675,
+      "tgg_per_kb": 17.822081256607763,
+      "tgga_share_of_tgg": 0.3728813559322034,
+      "tggg_share_of_tgg": 0.19491525423728814
+    },
+    {
+      "key": "HERV_K113",
+      "clade": "herv_fossil",
+      "A_frac": 0.3217905405405405,
+      "AG_over_GG": 0.9119727444637191,
+      "valid_bp": 9472,
+      "cas9_NGG_CCN_per_kb": 113.07010135135135,
+      "cas12a_TTTV_BAAA_per_kb": 42.22972972972973,
+      "cas12a_over_cas9_ratio": 0.3734827264239029,
+      "cbe_CAA_CAG_CGA_per_kb": 51.520270270270274,
+      "caa_share_of_gln": 0.5100222717149221,
+      "tgg_per_kb": 16.89189189189189,
+      "tgga_share_of_tgg": 0.33125,
+      "tggg_share_of_tgg": 0.28125
+    },
+    {
+      "key": "HERV_K115",
+      "clade": "herv_fossil",
+      "A_frac": 0.3227306351051464,
+      "AG_over_GG": 0.8982989081572643,
+      "valid_bp": 9463,
+      "cas9_NGG_CCN_per_kb": 113.28331395963227,
+      "cas12a_TTTV_BAAA_per_kb": 43.32664060023249,
+      "cas12a_over_cas9_ratio": 0.38246268656716415,
+      "cbe_CAA_CAG_CGA_per_kb": 51.146570854908596,
+      "caa_share_of_gln": 0.5235955056179775,
+      "tgg_per_kb": 17.0136320405791,
+      "tgga_share_of_tgg": 0.3416149068322981,
+      "tggg_share_of_tgg": 0.2732919254658385
+    }
+  ],
+  "sterilization_H6_hxb2": {
+    "APOBEC3G": {
+      "n_unique_lethal_sites": 117,
+      "n_dual_frame_double_kill_sites": 0,
+      "eps_LD50_pct": 0.590682060858061,
+      "eps_LD99_pct": 3.85958711797999,
+      "eps_LD999_3log_steril_pct": 5.733154488211478,
+      "survival_at_eps_1pct": 0.30854447063465107,
+      "survival_at_eps_2pct": 0.09406993761735902,
+      "survival_at_eps_5pct": 0.0024754936622809844
+    },
+    "APOBEC3F_TGG_A": {
+      "n_unique_lethal_sites": 38,
+      "n_dual_frame_double_kill_sites": 0,
+      "eps_LD50_pct": 1.807536035472912,
+      "eps_LD99_pct": 11.413320958991735,
+      "eps_LD999_3log_steril_pct": 16.62177765282108,
+      "survival_at_eps_1pct": 0.682554595010387,
+      "survival_at_eps_2pct": 0.46407788832877,
+      "survival_at_eps_5pct": 0.14239574134637467
+    },
+    "Vif_Blockade_A3GF": {
+      "n_unique_lethal_sites": 155,
+      "n_dual_frame_double_kill_sites": 0,
+      "eps_LD50_pct": 0.44619331600780354,
+      "eps_LD99_pct": 2.927374913067249,
+      "eps_LD999_3log_steril_pct": 4.3587681194323435,
+      "survival_at_eps_1pct": 0.21059844619672852,
+      "survival_at_eps_2pct": 0.04365577800468311,
+      "survival_at_eps_5pct": 0.0003524997552387528
+    },
+    "CBE_C_to_T": {
+      "n_unique_lethal_sites": 194,
+      "n_dual_frame_double_kill_sites": 0,
+      "eps_LD50_pct": 0.35665483146442023,
+      "eps_LD99_pct": 2.3458460743902787,
+      "eps_LD999_3log_steril_pct": 3.4980514842680943,
+      "survival_at_eps_1pct": 0.14230748778208857,
+      "survival_at_eps_2pct": 0.019854487644367643,
+      "survival_at_eps_5pct": 4.7684740773055926e-05
+    },
+    "Molnupiravir_CT_GA": {
+      "n_unique_lethal_sites": 374,
+      "n_dual_frame_double_kill_sites": 0,
+      "eps_LD50_pct": 0.18516183431069866,
+      "eps_LD99_pct": 1.2237790916441615,
+      "eps_LD999_3log_steril_pct": 1.830040997487714,
+      "survival_at_eps_1pct": 0.02331110064784238,
+      "survival_at_eps_2pct": 0.0005230609629406822,
+      "survival_at_eps_5pct": 4.662602347812628e-09
+    },
+    "Dual_Strike_VifBlock_plus_CBE": {
+      "n_unique_lethal_sites": 349,
+      "n_dual_frame_double_kill_sites": 0,
+      "eps_LD50_pct": 0.19841240914859615,
+      "eps_LD99_pct": 1.3108653339732768,
+      "eps_LD999_3log_steril_pct": 1.959839973151667,
+      "survival_at_eps_1pct": 0.02996973580906778,
+      "survival_at_eps_2pct": 0.0008667631049992374,
+      "survival_at_eps_5pct": 1.680885945112559e-08
+    }
+  },
+  "nogo_theorem_H6": {
+    "same_strand_out_of_frame_1hit_dual_stops": 0,
+    "sense_plus_antisense_1hit_dual_stops": 80
+  },
+  "synonymous_escape_floor_H7": {
+    "tot_W_inescapable": 90,
+    "tot_Q_inescapable": 179,
+    "tot_Q_CAA": 97,
+    "tot_Q_CAG": 82,
+    "tot_R_CGA_escapable": 15,
+    "tot_R_all": 197,
+    "CGA_share_of_Arg_pct": 7.614213197969543,
+    "uniform_CGA_expected_pct": 16.666666666666668,
+    "dipeptide_lock_H7b": {
+      "locked_A3G_sites": 117,
+      "locked_TGG_G_second_barrel": 27,
+      "locked_A3F_TGG_A_sites": 27,
+      "WR_ZAP_vs_A3F_frustrated_pairs": 8,
+      "WS_jointly_escapable_pairs": 5
+    },
+    "dual_impact_STOP_plus_Missense": {
+      "APOBEC3G": 15,
+      "APOBEC3F_TGG_A": 7,
+      "Vif_Blockade_A3GF": 22,
+      "CBE_C_to_T": 17,
+      "Dual_Strike_VifBlock_plus_CBE": 39
+    },
+    "escape_floors": {
+      "APOBEC3G_Trp_plus_W_G_lock": {
+        "native_sites": 117,
+        "inescapable_floor_sites": 117,
+        "inescapable_pct_of_native": 100.0,
+        "native_LD999_pct": 5.733154488211478,
+        "worst_case_escape_LD999_pct": 5.733154488211478
+      },
+      "APOBEC3F_W_A_dipep_lock": {
+        "native_sites": 38,
+        "inescapable_floor_sites": 27,
+        "inescapable_pct_of_native": 71.05263157894737,
+        "native_LD999_pct": 16.62177765282108,
+        "worst_case_escape_LD999_pct": 22.57363173188729
+      },
+      "Vif_Blockade_exact_lock": {
+        "native_sites": 155,
+        "inescapable_floor_sites": 144,
+        "inescapable_pct_of_native": 92.90322580645162,
+        "native_LD999_pct": 4.3587681194323435,
+        "worst_case_escape_LD999_pct": 4.683811676521243
+      },
+      "CBE_Gln_only": {
+        "native_sites": 194,
+        "inescapable_floor_sites": 179,
+        "inescapable_pct_of_native": 92.26804123711341,
+        "native_LD999_pct": 3.4980514842680943,
+        "worst_case_escape_LD999_pct": 3.785567310721938
+      },
+      "Dual_Strike_exact_lock": {
+        "native_sites": 349,
+        "inescapable_floor_sites": 323,
+        "inescapable_pct_of_native": 92.55014326647564,
+        "native_LD999_pct": 1.959839973151667,
+        "worst_case_escape_LD999_pct": 2.115917520182442
+      },
+      "Molnupiravir_2xTrp_plus_Gln": {
+        "native_sites": 374,
+        "inescapable_floor_sites": 359,
+        "inescapable_pct_of_native": 95.98930481283422,
+        "native_LD999_pct": 1.830040997487714,
+        "worst_case_escape_LD999_pct": 1.9057719107777094
+      }
+    },
+    "by_gene": {
+      "gag": {
+        "n_W_TGG_inescapable": 9,
+        "n_Q_CAA_CAG_inescapable": 34,
+        "n_R_CGA_escapable": 2,
+        "n_R_all": 31,
+        "CGA_share_of_Arg_pct": 6.451612903225806
+      },
+      "pol": {
+        "n_W_TGG_inescapable": 29,
+        "n_Q_CAA_CAG_inescapable": 65,
+        "n_R_CGA_escapable": 1,
+        "n_R_all": 42,
+        "CGA_share_of_Arg_pct": 2.380952380952381
+      },
+      "vif": {
+        "n_W_TGG_inescapable": 8,
+        "n_Q_CAA_CAG_inescapable": 8,
+        "n_R_CGA_escapable": 0,
+        "n_R_all": 15,
+        "CGA_share_of_Arg_pct": 0.0
+      },
+      "vpr": {
+        "n_W_TGG_inescapable": 3,
+        "n_Q_CAA_CAG_inescapable": 7,
+        "n_R_CGA_escapable": 2,
+        "n_R_all": 12,
+        "CGA_share_of_Arg_pct": 16.666666666666668
+      },
+      "tat": {
+        "n_W_TGG_inescapable": 1,
+        "n_Q_CAA_CAG_inescapable": 8,
+        "n_R_CGA_escapable": 3,
+        "n_R_all": 8,
+        "CGA_share_of_Arg_pct": 37.5
+      },
+      "rev": {
+        "n_W_TGG_inescapable": 1,
+        "n_Q_CAA_CAG_inescapable": 7,
+        "n_R_CGA_escapable": 3,
+        "n_R_all": 16,
+        "CGA_share_of_Arg_pct": 18.75
+      },
+      "vpu": {
+        "n_W_TGG_inescapable": 2,
+        "n_Q_CAA_CAG_inescapable": 2,
+        "n_R_CGA_escapable": 0,
+        "n_R_all": 6,
+        "CGA_share_of_Arg_pct": 0.0
+      },
+      "env": {
+        "n_W_TGG_inescapable": 31,
+        "n_Q_CAA_CAG_inescapable": 42,
+        "n_R_CGA_escapable": 1,
+        "n_R_all": 53,
+        "CGA_share_of_Arg_pct": 1.8867924528301887
+      },
+      "nef": {
+        "n_W_TGG_inescapable": 6,
+        "n_Q_CAA_CAG_inescapable": 6,
+        "n_R_CGA_escapable": 3,
+        "n_R_all": 14,
+        "CGA_share_of_Arg_pct": 21.428571428571427
+      }
+    }
+  },
+  "two_pincer_tradeoff_H8": {
+    "n_genes": 9,
+    "A_frac_vs_CpG_OE": {
+      "n": 9,
+      "rho": -0.7166666666666667,
+      "p_twosided": 0.029818035695845287
+    },
+    "TGG100_vs_CpG_OE": {
+      "n": 9,
+      "rho": -0.43333333333333335,
+      "p_twosided": 0.2439524358800516
+    },
+    "vif_tgg_rank_of_9": 1,
+    "rev_tat_mean_CpG": 0.484364882606938,
+    "pol_vif_vpu_mean_CpG": 0.042905972406079886,
+    "genes": [
+      {
+        "gene": "gag",
+        "A_frac": 0.3685961410512309,
+        "cpg_oe": 0.20824090505767529,
+        "tgg_per_100": 1.7964071856287425,
+        "anti_stop_pct": 9.312638580931264
+      },
+      {
+        "gene": "pol",
+        "A_frac": 0.3895542248835662,
+        "cpg_oe": 0.08844478455380267,
+        "tgg_per_100": 2.8942115768463075,
+        "anti_stop_pct": 7.576601671309192
+      },
+      {
+        "gene": "vif",
+        "A_frac": 0.3609671848013817,
+        "cpg_oe": 0.04027313266443701,
+        "tgg_per_100": 4.1450777202072535,
+        "anti_stop_pct": 11.692307692307692
+      },
+      {
+        "gene": "vpr",
+        "A_frac": 0.32646048109965636,
+        "cpg_oe": 0.20923520923520922,
+        "tgg_per_100": 3.0927835051546393,
+        "anti_stop_pct": 6.586826347305389
+      },
+      {
+        "gene": "tat",
+        "A_frac": 0.31417624521072796,
+        "cpg_oe": 0.3955375253549696,
+        "tgg_per_100": 1.1494252873563218,
+        "anti_stop_pct": 8.280254777070065
+      },
+      {
+        "gene": "rev",
+        "A_frac": 0.29914529914529914,
+        "cpg_oe": 0.5731922398589064,
+        "tgg_per_100": 0.8547008547008547,
+        "anti_stop_pct": 9.523809523809524
+      },
+      {
+        "gene": "vpu",
+        "A_frac": 0.3855421686746988,
+        "cpg_oe": 0.0,
+        "tgg_per_100": 2.4096385542168677,
+        "anti_stop_pct": 7.482993197278912
+      },
+      {
+        "gene": "env",
+        "A_frac": 0.34655775962660446,
+        "cpg_oe": 0.2465318772136954,
+        "tgg_per_100": 3.617269544924154,
+        "anti_stop_pct": 9.39153439153439
+      },
+      {
+        "gene": "nef",
+        "A_frac": 0.3059581320450886,
+        "cpg_oe": 0.1878787878787879,
+        "tgg_per_100": 2.898550724637681,
+        "anti_stop_pct": 7.936507936507937
+      }
+    ]
+  },
+  "gene_lethal_traps_H6": {
+    "gag": {
+      "APOBEC3G": 13,
+      "APOBEC3F_TGG_A": 4,
+      "Vif_Blockade_A3GF": 17,
+      "CBE_C_to_T": 36,
+      "Molnupiravir_CT_GA": 54
+    },
+    "pol": {
+      "APOBEC3G": 38,
+      "APOBEC3F_TGG_A": 12,
+      "Vif_Blockade_A3GF": 50,
+      "CBE_C_to_T": 66,
+      "Molnupiravir_CT_GA": 124
+    },
+    "vif": {
+      "APOBEC3G": 9,
+      "APOBEC3F_TGG_A": 3,
+      "Vif_Blockade_A3GF": 12,
+      "CBE_C_to_T": 8,
+      "Molnupiravir_CT_GA": 24
+    },
+    "vpr": {
+      "APOBEC3G": 4,
+      "APOBEC3F_TGG_A": 1,
+      "Vif_Blockade_A3GF": 5,
+      "CBE_C_to_T": 9,
+      "Molnupiravir_CT_GA": 15
+    },
+    "tat": {
+      "APOBEC3G": 1,
+      "APOBEC3F_TGG_A": 1,
+      "Vif_Blockade_A3GF": 2,
+      "CBE_C_to_T": 11,
+      "Molnupiravir_CT_GA": 13
+    },
+    "rev": {
+      "APOBEC3G": 1,
+      "APOBEC3F_TGG_A": 1,
+      "Vif_Blockade_A3GF": 2,
+      "CBE_C_to_T": 10,
+      "Molnupiravir_CT_GA": 12
+    },
+    "vpu": {
+      "APOBEC3G": 3,
+      "APOBEC3F_TGG_A": 0,
+      "Vif_Blockade_A3GF": 3,
+      "CBE_C_to_T": 2,
+      "Molnupiravir_CT_GA": 6
+    },
+    "env": {
+      "APOBEC3G": 42,
+      "APOBEC3F_TGG_A": 14,
+      "Vif_Blockade_A3GF": 56,
+      "CBE_C_to_T": 43,
+      "Molnupiravir_CT_GA": 105
+    },
+    "nef": {
+      "APOBEC3G": 6,
+      "APOBEC3F_TGG_A": 2,
+      "Vif_Blockade_A3GF": 8,
+      "CBE_C_to_T": 9,
+      "Molnupiravir_CT_GA": 21
+    }
+  },
+  "enzyme_crosstalk_H0b": {
+    "W_pm": {
+      "APOBEC3G": {
+        "APOBEC3G": 0.9999999999999992,
+        "APOBEC3F": 0.08725619877667215,
+        "ADAR1": -0.13714390333538062,
+        "ZAP_CpG": 0.08437234547272524,
+        "CBE_C_to_T": -0.18786873068976048
+      },
+      "APOBEC3F": {
+        "APOBEC3G": 0.08725619877667215,
+        "APOBEC3F": 0.9999999999999991,
+        "ADAR1": -0.6302970665993713,
+        "ZAP_CpG": 0.010078548554702162,
+        "CBE_C_to_T": -0.20685415726665407
+      },
+      "ADAR1": {
+        "APOBEC3G": -0.13714390333538062,
+        "APOBEC3F": -0.6302970665993713,
+        "ADAR1": 1.0000000000000002,
+        "ZAP_CpG": -0.020817811013292938,
+        "CBE_C_to_T": 0.5011330394862836
+      },
+      "ZAP_CpG": {
+        "APOBEC3G": 0.08437234547272524,
+        "APOBEC3F": 0.010078548554702162,
+        "ADAR1": -0.020817811013292938,
+        "ZAP_CpG": 1.0,
+        "CBE_C_to_T": 0.06414855644439671
+      },
+      "CBE_C_to_T": {
+        "APOBEC3G": -0.18786873068976048,
+        "APOBEC3F": -0.20685415726665407,
+        "ADAR1": 0.5011330394862836,
+        "ZAP_CpG": 0.06414855644439671,
+        "CBE_C_to_T": 0.9999999999999991
+      }
+    },
+    "W_mm": {
+      "APOBEC3G": {
+        "APOBEC3G": 0.9999999999999996,
+        "APOBEC3F": 0.0557413854782005,
+        "ADAR1": 0.17476167622580027,
+        "ZAP_CpG": 0.12524815450830978,
+        "CBE_C_to_T": 0.10376720410664449
+      },
+      "APOBEC3F": {
+        "APOBEC3G": 0.0557413854782005,
+        "APOBEC3F": 0.9999999999999992,
+        "ADAR1": 0.035829597728040626,
+        "ZAP_CpG": 0.08744676888651441,
+        "CBE_C_to_T": 0.14190561895054007
+      },
+      "ADAR1": {
+        "APOBEC3G": 0.17476167622580027,
+        "APOBEC3F": 0.035829597728040626,
+        "ADAR1": 0.9999999999999989,
+        "ZAP_CpG": 0.03436751831109314,
+        "CBE_C_to_T": 0.2971960866300266
+      },
+      "ZAP_CpG": {
+        "APOBEC3G": 0.12524815450830978,
+        "APOBEC3F": 0.08744676888651441,
+        "ADAR1": 0.03436751831109314,
+        "ZAP_CpG": 1.0,
+        "CBE_C_to_T": 0.2103906636942327
+      },
+      "CBE_C_to_T": {
+        "APOBEC3G": 0.10376720410664449,
+        "APOBEC3F": 0.14190561895054007,
+        "ADAR1": 0.2971960866300266,
+        "ZAP_CpG": 0.2103906636942327,
+        "CBE_C_to_T": 0.9999999999999997
+      }
+    }
+  },
+  "pan_hiv1_M_10of10_20mers": 63,
+  "pan_hiv1_M_9of10_20mers": 119,
+  "ultra_conserved_kill_islands": [
+    {
+      "start_1b": 4582,
+      "end_1b": 4604,
+      "length_bp": 23,
+      "genes": "pol+vif",
+      "max_frame_depth": 2,
+      "A3G_stop_sites_1b": [
+        4600
+      ],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [
+        4595,
+        4602
+      ],
+      "n_total_lethal_stops": 3,
+      "n_Cas9_PAMs": 2,
+      "n_Cas12a_PAMs": 1,
+      "seq": "GGATTATGGAAAACAGATGGCAG",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": true,
+      "conserved_in_HIV1_ONP_of_3": 2
+    },
+    {
+      "start_1b": 4499,
+      "end_1b": 4521,
+      "length_bp": 23,
+      "genes": "pol",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [
+        4503
+      ],
+      "A3F_stop_sites_1b": [
+        4504
+      ],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 2,
+      "n_Cas9_PAMs": 5,
+      "n_Cas12a_PAMs": 1,
+      "seq": "CTCTGGAAAGGTGAAGGGGCAGT",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": false,
+      "conserved_in_HIV1_ONP_of_3": 1
+    },
+    {
+      "start_1b": 1921,
+      "end_1b": 1941,
+      "length_bp": 21,
+      "genes": "pol",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [
+        1923
+      ],
+      "A3F_stop_sites_1b": [
+        1924
+      ],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 2,
+      "n_Cas9_PAMs": 3,
+      "n_Cas12a_PAMs": 2,
+      "seq": "ATGGAAACCAAAAATGATAGG",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": true,
+      "conserved_in_HIV1_ONP_of_3": 2
+    },
+    {
+      "start_1b": 1620,
+      "end_1b": 1641,
+      "length_bp": 22,
+      "genes": "gag+pol",
+      "max_frame_depth": 2,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [
+        1623
+      ],
+      "n_total_lethal_stops": 1,
+      "n_Cas9_PAMs": 3,
+      "n_Cas12a_PAMs": 1,
+      "seq": "AGACAGGCTAATTTTTTAGGGA",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": true,
+      "conserved_in_HIV1_ONP_of_3": 1
+    },
+    {
+      "start_1b": 3719,
+      "end_1b": 3738,
+      "length_bp": 20,
+      "genes": "pol",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [
+        3734
+      ],
+      "n_total_lethal_stops": 1,
+      "n_Cas9_PAMs": 2,
+      "n_Cas12a_PAMs": 1,
+      "seq": "ATTGGAGGAAATGAACAAGT",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": false,
+      "conserved_in_HIV1_ONP_of_3": 0
+    },
+    {
+      "start_1b": 8610,
+      "end_1b": 8635,
+      "length_bp": 26,
+      "genes": "nef",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 0,
+      "n_Cas9_PAMs": 6,
+      "n_Cas12a_PAMs": 3,
+      "seq": "TTTTTAAAAGAAAAGGGGGGACTGGA",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": true,
+      "conserved_in_HIV1_ONP_of_3": 3
+    },
+    {
+      "start_1b": 4327,
+      "end_1b": 4346,
+      "length_bp": 20,
+      "genes": "pol",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 0,
+      "n_Cas9_PAMs": 5,
+      "n_Cas12a_PAMs": 3,
+      "seq": "TTTTAAAAGAAAAGGGGGGA",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": true,
+      "conserved_in_HIV1_ONP_of_3": 3
+    },
+    {
+      "start_1b": 307,
+      "end_1b": 353,
+      "length_bp": 47,
+      "genes": "gag",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 0,
+      "n_Cas9_PAMs": 5,
+      "n_Cas12a_PAMs": 1,
+      "seq": "TTTGACTAGCGGAGGCTAGAAGGAGAGAGATGGGTGCGAGAGCGTCA",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": false,
+      "conserved_in_HIV1_ONP_of_3": 1
+    },
+    {
+      "start_1b": 1874,
+      "end_1b": 1902,
+      "length_bp": 29,
+      "genes": "pol",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 0,
+      "n_Cas9_PAMs": 1,
+      "n_Cas12a_PAMs": 0,
+      "seq": "ACAGGAGCAGATGATACAGTATTAGAAGA",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": false,
+      "conserved_in_HIV1_ONP_of_3": 0
+    },
+    {
+      "start_1b": 1363,
+      "end_1b": 1384,
+      "length_bp": 22,
+      "genes": "gag",
+      "max_frame_depth": 1,
+      "A3G_stop_sites_1b": [],
+      "A3F_stop_sites_1b": [],
+      "CBE_stop_sites_1b": [],
+      "n_total_lethal_stops": 0,
+      "n_Cas9_PAMs": 0,
+      "n_Cas12a_PAMs": 1,
+      "seq": "TAGAAGAAATGATGACAGCATG",
+      "rb1_exact_20mer_offtargets": 0,
+      "conserved_in_SIVcpz_MB66": false,
+      "conserved_in_HIV1_ONP_of_3": 0
+    }
+  ],
+  "multiplex_excision_cocktail": {
+    "islands": [
+      "gag (307..353)",
+      "pol+vif (4582..4604)",
+      "nef (8610..8635)"
+    ],
+    "fragment_1_bp": 4275,
+    "fragment_2_bp": 4028,
+    "full_excision_span_bp": 8329,
+    "full_excision_pct_of_HXB2": 90.72,
+    "total_rb1_offtargets": 0,
+    "total_Cas9_PAMs": 13,
+    "total_Cas12a_PAMs": 5
+  },
+  "runtime_s": 2.987229824066162
+}

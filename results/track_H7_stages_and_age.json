@@ -1,0 +1,306 @@
+{
+  "version": "3.7.0",
+  "ltr_vs_body_aging_clock": {
+    "ltr_CpG_OE": 0.48301555993863693,
+    "body_CpG_OE": 0.17300316019771497,
+    "ltr_over_body_CpG_ratio": 2.7919464556984237,
+    "ltr_SBS1_eligible_pct": 7.266542980828694,
+    "body_SBS1_eligible_pct": 1.4413576659304892
+  },
+  "immunosenescence_amplification_H10": {
+    "APOBEC3G": {
+      "n_sites": 117,
+      "eps_young_pct": 5.733154488211478,
+      "eps_old_pct": 2.866577244105739,
+      "survival_young": 0.0010000000000000007,
+      "survival_old": 0.033276452887080546,
+      "escape_amplification_fold": 33.276452887080524,
+      "elasticity_eta_at_young": -7.115747551315471,
+      "asymptotic_sqrt1000_limit": 31.622776601683793
+    },
+    "Vif_Blockade_A3GF": {
+      "n_sites": 155,
+      "eps_young_pct": 4.3587681194323435,
+      "eps_old_pct": 2.1793840597161718,
+      "survival_young": 0.0010000000000000028,
+      "survival_old": 0.032863281605266706,
+      "escape_amplification_fold": 32.863281605266614,
+      "elasticity_eta_at_young": -7.063993690040323,
+      "asymptotic_sqrt1000_limit": 31.622776601683793
+    },
+    "CBE_C_to_T": {
+      "n_sites": 194,
+      "eps_young_pct": 3.4980514842680943,
+      "eps_old_pct": 1.7490257421340472,
+      "survival_young": 0.0009999999999999942,
+      "survival_old": 0.03261008376823952,
+      "escape_amplification_fold": 32.61008376823971,
+      "elasticity_eta_at_young": -7.032210213220516,
+      "asymptotic_sqrt1000_limit": 31.622776601683793
+    },
+    "Dual_Strike_VifBlock_plus_CBE": {
+      "n_sites": 349,
+      "eps_young_pct": 1.959839973151667,
+      "eps_old_pct": 0.9799199865758335,
+      "survival_young": 0.0009999999999999853,
+      "survival_old": 0.032167866075141306,
+      "escape_amplification_fold": 32.16786607514178,
+      "elasticity_eta_at_young": -6.976571136181565,
+      "asymptotic_sqrt1000_limit": 31.622776601683793
+    }
+  },
+  "fixed_dose_age65_rescue_H10": {
+    "aged_host_fixed_dose_pct": 2.0,
+    "S_APOBEC3G": 0.09406993761735902,
+    "S_Vif_Blockade": 0.04365577800468311,
+    "S_CBE": 0.019854487644367643,
+    "S_Dual_Strike": 0.0008667631049992374,
+    "Dual_Strike_rescue_fold_vs_APOBEC3G": 108.53015901898799,
+    "Dual_Strike_restores_3log_steril_in_aged": true,
+    "full_dose_grid": {
+      "eps_1pct": {
+        "aged_host_fixed_dose_pct": 1.0,
+        "S_APOBEC3G": 0.30854447063465107,
+        "S_Vif_Blockade": 0.21059844619672852,
+        "S_CBE": 0.14230748778208857,
+        "S_Dual_Strike": 0.02996973580906778,
+        "Dual_Strike_rescue_fold_vs_APOBEC3G": 10.295201552670893,
+        "Dual_Strike_restores_3log_steril_in_aged": false
+      },
+      "eps_2pct": {
+        "aged_host_fixed_dose_pct": 2.0,
+        "S_APOBEC3G": 0.09406993761735902,
+        "S_Vif_Blockade": 0.04365577800468311,
+        "S_CBE": 0.019854487644367643,
+        "S_Dual_Strike": 0.0008667631049992374,
+        "Dual_Strike_rescue_fold_vs_APOBEC3G": 108.53015901898799,
+        "Dual_Strike_restores_3log_steril_in_aged": true
+      },
+      "eps_3pct": {
+        "aged_host_fixed_dose_pct": 3.0,
+        "S_APOBEC3G": 0.0283330226727589,
+        "S_Vif_Blockade": 0.008904690130187073,
+        "S_CBE": 0.0027146662752351525,
+        "S_Dual_Strike": 2.417326198783817e-05,
+        "Dual_Strike_rescue_fold_vs_APOBEC3G": 1172.0810657251616,
+        "Dual_Strike_restores_3log_steril_in_aged": true
+      }
+    }
+  },
+  "live_clinical_stages": {
+    "Stage1_Acute_TF": {
+      "n": 5,
+      "median_A_pct": 36.3916115796672,
+      "median_CpG_OE": 0.18400134102858143,
+      "median_GG_OE": 1.2293311971974088,
+      "median_TGG_per_kb": 21.10426648414328,
+      "median_PR2_pct": 53.587267172563315,
+      "genomes": [
+        {
+          "acc": "PQ246051.1",
+          "len": 9752,
+          "title": "HIV-1 isolate 175027_V1 from Rwanda, complete genome",
+          "A_frac": 0.35172272354388845,
+          "cpg_oe": 0.1970092435667867,
+          "gg_oe": 1.211116071396887,
+          "PR2_ok_raw": 0.5554614015761377,
+          "tgg_per_kb": 22.66201804757998,
+          "cas12a_over_cas9": 0.33363309352517984
+        },
+        {
+          "acc": "ON862692.1",
+          "len": 8657,
+          "title": "HIV-1 isolate 198-7-6-TF from South Africa gag protein (gag) and pol p",
+          "A_frac": 0.36837241538639254,
+          "cpg_oe": 0.16818409994929145,
+          "gg_oe": 1.2511582310103107,
+          "PR2_ok_raw": 0.5278327071386197,
+          "tgg_per_kb": 21.601016518424398,
+          "cas12a_over_cas9": 0.3767195767195767
+        },
+        {
+          "acc": "ON862691.1",
+          "len": 8766,
+          "title": "HIV-1 isolate 527-C12-TF from South Africa gag protein (gag) gene, com",
+          "A_frac": 0.36390600045630844,
+          "cpg_oe": 0.18400134102858143,
+          "gg_oe": 1.2347635103768995,
+          "PR2_ok_raw": 0.5363411006445216,
+          "tgg_per_kb": 21.10426648414328,
+          "cas12a_over_cas9": 0.3532494758909853
+        },
+        {
+          "acc": "ON862690.1",
+          "len": 8774,
+          "title": "HIV-1 isolate 527-20-TF from South Africa gag protein (gag) gene, comp",
+          "A_frac": 0.363916115796672,
+          "cpg_oe": 0.19698529446160512,
+          "gg_oe": 1.2243019523039027,
+          "PR2_ok_raw": 0.5358726717256331,
+          "tgg_per_kb": 20.857077729655803,
+          "cas12a_over_cas9": 0.3551106427818757
+        },
+        {
+          "acc": "ON862689.1",
+          "len": 8796,
+          "title": "HIV-1 isolate 039-C8-TF from South Africa gag protein (gag) gene, comp",
+          "A_frac": 0.3678944974988631,
+          "cpg_oe": 0.1731806844218301,
+          "gg_oe": 1.2293311971974088,
+          "PR2_ok_raw": 0.5304267522115291,
+          "tgg_per_kb": 20.6912232833106,
+          "cas12a_over_cas9": 0.36012526096033404
+        }
+      ]
+    },
+    "Stage2_Controller_LTNP": {
+      "n": 4,
+      "median_A_pct": 35.70286349953962,
+      "median_CpG_OE": 0.20855714531911257,
+      "median_GG_OE": 1.1969094830013378,
+      "median_TGG_per_kb": 21.7485433511865,
+      "median_PR2_pct": 51.11832403947771,
+      "genomes": [
+        {
+          "acc": "DQ054367.2",
+          "len": 9490,
+          "title": "HIV-1 isolate 04KBH8 from South Korea, complete genome",
+          "A_frac": 0.35672884392454424,
+          "cpg_oe": 0.21431985734874237,
+          "gg_oe": 1.1914487576053416,
+          "PR2_ok_raw": 0.536031376605465,
+          "tgg_per_kb": 21.709347665718198,
+          "cas12a_over_cas9": 0.36302032913843174
+        },
+        {
+          "acc": "MK499378.1",
+          "len": 9154,
+          "title": "HIV-1 isolate VA40774 from USA, partial genome",
+          "A_frac": 0.35973344985798555,
+          "cpg_oe": 0.2027944332894828,
+          "gg_oe": 1.1994430541163927,
+          "PR2_ok_raw": 0.5061187214611872,
+          "tgg_per_kb": 21.73913043478261,
+          "cas12a_over_cas9": 0.34774066797642433
+        },
+        {
+          "acc": "JQ341411.1",
+          "len": 9128,
+          "title": "HIV-1 isolate 07KYY4 from South Korea, complete genome",
+          "A_frac": 0.3560473269062226,
+          "cpg_oe": 0.22081277585238973,
+          "gg_oe": 1.1982886669095307,
+          "PR2_ok_raw": 0.5113774698005431,
+          "tgg_per_kb": 22.020157756354074,
+          "cas12a_over_cas9": 0.3454011741682974
+        },
+        {
+          "acc": "AF224507.1",
+          "len": 9238,
+          "title": "HIV-1 strain HIV-1wk from South Korea, complete genome",
+          "A_frac": 0.3573284260662481,
+          "cpg_oe": 0.18849789401508474,
+          "gg_oe": 1.195530299093145,
+          "PR2_ok_raw": 0.5109890109890111,
+          "tgg_per_kb": 21.757956267590387,
+          "cas12a_over_cas9": 0.344213649851632
+        }
+      ]
+    },
+    "Stage3_Hypermutated_Reservoir": {
+      "n": 5,
+      "median_A_pct": 38.495624238395926,
+      "median_CpG_OE": 0.20745071068317283,
+      "median_GG_OE": 1.0073624514973636,
+      "median_TGG_per_kb": 10.745541154314834,
+      "median_PR2_pct": 51.853753722912586,
+      "genomes": [
+        {
+          "acc": "AF442567.2",
+          "len": 8209,
+          "title": "HIV-1 clone TZBFL0170 from Tanzania, partial genome",
+          "A_frac": 0.3900596905835059,
+          "cpg_oe": 0.19496374261848667,
+          "gg_oe": 1.0073624514973636,
+          "PR2_ok_raw": 0.5185375372291259,
+          "tgg_per_kb": 10.476306492873675,
+          "cas12a_over_cas9": 0.5292397660818714
+        },
+        {
+          "acc": "AF442568.1",
+          "len": 9027,
+          "title": "HIV-1 clone TZBFL0169 from Tanzania, partial genome",
+          "A_frac": 0.38495624238395926,
+          "cpg_oe": 0.26129169459481727,
+          "gg_oe": 0.9834542575635395,
+          "PR2_ok_raw": 0.5242587601078167,
+          "tgg_per_kb": 10.745541154314834,
+          "cas12a_over_cas9": 0.4788189987163029
+        },
+        {
+          "acc": "MH897919.1",
+          "len": 9099,
+          "title": "HIV-1 isolate 439_133+F_w03VT from USA, complete genome",
+          "A_frac": 0.4002637652489284,
+          "cpg_oe": 0.23134272695218205,
+          "gg_oe": 0.7725735826929312,
+          "PR2_ok_raw": 0.5147229755908562,
+          "tgg_per_kb": 6.704033410264864,
+          "cas12a_over_cas9": 0.6195652173913043
+        },
+        {
+          "acc": "MH897917.1",
+          "len": 9050,
+          "title": "HIV-1 isolate 432_133+F_w18VT_WG from USA, complete genome",
+          "A_frac": 0.3602209944751381,
+          "cpg_oe": 0.20745071068317283,
+          "gg_oe": 1.1851608689189974,
+          "PR2_ok_raw": 0.5162355040142729,
+          "tgg_per_kb": 21.104972375690608,
+          "cas12a_over_cas9": 0.35905349794238683
+        },
+        {
+          "acc": "MH897916.1",
+          "len": 8536,
+          "title": "HIV-1 isolate 426_34+F_w09_20VT from USA, complete genome",
+          "A_frac": 0.3535613870665417,
+          "cpg_oe": 0.18295328243805892,
+          "gg_oe": 1.2131342806984835,
+          "PR2_ok_raw": 0.5519918973666442,
+          "tgg_per_kb": 21.90721649484536,
+          "cas12a_over_cas9": 0.3519494204425711
+        }
+      ]
+    }
+  },
+  "stage_contrasts": {
+    "Acute_TF_vs_Hypermutated_A_frac": {
+      "n1": 5,
+      "n2": 5,
+      "median1": 0.363916115796672,
+      "median2": 0.38495624238395926,
+      "rank_biserial_r": -0.36,
+      "p_twosided": 0.42063492063492064,
+      "method": "exact_dp"
+    },
+    "Acute_TF_vs_Hypermutated_gg_oe": {
+      "n1": 5,
+      "n2": 5,
+      "median1": 1.2293311971974088,
+      "median2": 1.0073624514973636,
+      "rank_biserial_r": 0.92,
+      "p_twosided": 0.015873015873015872,
+      "method": "exact_dp"
+    },
+    "Acute_TF_vs_Hypermutated_tgg_per_kb": {
+      "n1": 5,
+      "n2": 5,
+      "median1": 21.10426648414328,
+      "median2": 10.745541154314834,
+      "rank_biserial_r": 0.44,
+      "p_twosided": 0.30952380952380953,
+      "method": "exact_dp"
+    }
+  },
+  "runtime_s": 6.0556769371032715
+}

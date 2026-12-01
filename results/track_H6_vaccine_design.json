@@ -1,0 +1,731 @@
+{
+  "version": "3.7.0",
+  "gene_ctl_10of10_summary": [
+    {
+      "gene": "gag",
+      "aa_len": 500,
+      "total_9mers": 492,
+      "conserved_10of10_9mers": 23,
+      "conserved_10of10_pct": 4.67479674796748,
+      "n_merged_domains": 7
+    },
+    {
+      "gene": "pol",
+      "aa_len": 1001,
+      "total_9mers": 993,
+      "conserved_10of10_9mers": 119,
+      "conserved_10of10_pct": 11.983887210473313,
+      "n_merged_domains": 24
+    },
+    {
+      "gene": "vif",
+      "aa_len": 192,
+      "total_9mers": 184,
+      "conserved_10of10_9mers": 2,
+      "conserved_10of10_pct": 1.0869565217391304,
+      "n_merged_domains": 1
+    },
+    {
+      "gene": "vpr",
+      "aa_len": 96,
+      "total_9mers": 88,
+      "conserved_10of10_9mers": 0,
+      "conserved_10of10_pct": 0.0,
+      "n_merged_domains": 0
+    },
+    {
+      "gene": "tat",
+      "aa_len": 86,
+      "total_9mers": 78,
+      "conserved_10of10_9mers": 0,
+      "conserved_10of10_pct": 0.0,
+      "n_merged_domains": 0
+    },
+    {
+      "gene": "rev",
+      "aa_len": 116,
+      "total_9mers": 108,
+      "conserved_10of10_9mers": 1,
+      "conserved_10of10_pct": 0.9259259259259259,
+      "n_merged_domains": 1
+    },
+    {
+      "gene": "vpu",
+      "aa_len": 82,
+      "total_9mers": 74,
+      "conserved_10of10_9mers": 2,
+      "conserved_10of10_pct": 2.7027027027027026,
+      "n_merged_domains": 1
+    },
+    {
+      "gene": "env",
+      "aa_len": 856,
+      "total_9mers": 848,
+      "conserved_10of10_9mers": 9,
+      "conserved_10of10_pct": 1.0613207547169812,
+      "n_merged_domains": 4
+    },
+    {
+      "gene": "nef",
+      "aa_len": 206,
+      "total_9mers": 198,
+      "conserved_10of10_9mers": 0,
+      "conserved_10of10_pct": 0.0,
+      "n_merged_domains": 0
+    }
+  ],
+  "conserved_aa_domains": [
+    {
+      "gene": "gag",
+      "aa_start": 129,
+      "aa_end": 137,
+      "aa_len": 9,
+      "peptide": "SQNYPIVQN"
+    },
+    {
+      "gene": "gag",
+      "aa_start": 150,
+      "aa_end": 158,
+      "aa_len": 9,
+      "peptide": "RTLNAWVKV"
+    },
+    {
+      "gene": "gag",
+      "aa_start": 191,
+      "aa_end": 202,
+      "aa_len": 12,
+      "peptide": "VGGHQAAMQMLK"
+    },
+    {
+      "gene": "gag",
+      "aa_start": 269,
+      "aa_end": 279,
+      "aa_len": 11,
+      "peptide": "GLNKIVRMYSP"
+    },
+    {
+      "gene": "gag",
+      "aa_start": 287,
+      "aa_end": 300,
+      "aa_len": 14,
+      "peptide": "QGPKEPFRDYVDRF"
+    },
+    {
+      "gene": "gag",
+      "aa_start": 344,
+      "aa_end": 356,
+      "aa_len": 13,
+      "peptide": "EEMMTACQGVGGP"
+    },
+    {
+      "gene": "gag",
+      "aa_start": 358,
+      "aa_end": 368,
+      "aa_len": 11,
+      "peptide": "HKARVLAEAMS"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 75,
+      "aa_end": 88,
+      "aa_len": 14,
+      "peptide": "EALLDTGADDTVLE"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 96,
+      "aa_end": 110,
+      "aa_len": 15,
+      "peptide": "WKPKMIGGIGGFIKV"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 125,
+      "aa_end": 135,
+      "aa_len": 11,
+      "peptide": "AIGTVLVGPTP"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 175,
+      "aa_end": 187,
+      "aa_len": 13,
+      "peptide": "KQWPLTEEKIKAL"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 203,
+      "aa_end": 212,
+      "aa_len": 10,
+      "peptide": "IGPENPYNTP"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 232,
+      "aa_end": 243,
+      "aa_len": 12,
+      "peptide": "ELNKRTQDFWEV"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 289,
+      "aa_end": 299,
+      "aa_len": 11,
+      "peptide": "NNETPGIRYQY"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 338,
+      "aa_end": 352,
+      "aa_len": 15,
+      "peptide": "DDLYVGSDLEIGQHR"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 373,
+      "aa_end": 384,
+      "aa_len": 12,
+      "peptide": "KHQKEPPFLWMG"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 559,
+      "aa_end": 573,
+      "aa_len": 15,
+      "peptide": "WQATWIPEWEFVNTP"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 575,
+      "aa_end": 583,
+      "aa_len": 9,
+      "peptide": "LVKLWYQLE"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 645,
+      "aa_end": 659,
+      "aa_len": 15,
+      "peptide": "EVNIVTDSQYALGII"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 688,
+      "aa_end": 706,
+      "aa_len": 19,
+      "peptide": "WVPAHKGIGGNEQVDKLVS"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 713,
+      "aa_end": 722,
+      "aa_len": 10,
+      "peptide": "LFLDGIDKAQ"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 771,
+      "aa_end": 784,
+      "aa_len": 14,
+      "peptide": "PGIWQLDCTHLEGK"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 786,
+      "aa_end": 794,
+      "aa_len": 9,
+      "peptide": "ILVAVHVAS"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 796,
+      "aa_end": 813,
+      "aa_len": 18,
+      "peptide": "YIEAEVIPAETGQETAYF"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 815,
+      "aa_end": 823,
+      "aa_len": 9,
+      "peptide": "LKLAGRWPV"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 827,
+      "aa_end": 835,
+      "aa_len": 9,
+      "peptide": "HTDNGSNFT"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 850,
+      "aa_end": 866,
+      "aa_len": 17,
+      "peptide": "QEFGIPYNPQSQGVVES"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 868,
+      "aa_end": 879,
+      "aa_len": 12,
+      "peptide": "NKELKKIIGQVR"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 887,
+      "aa_end": 900,
+      "aa_len": 14,
+      "peptide": "TAVQMAVFIHNFKR"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 936,
+      "aa_end": 944,
+      "aa_len": 9,
+      "peptide": "FRVYYRDSR"
+    },
+    {
+      "gene": "pol",
+      "aa_start": 948,
+      "aa_end": 966,
+      "aa_len": 19,
+      "peptide": "WKGPAKLLWKGEGAVVIQD"
+    },
+    {
+      "gene": "vif",
+      "aa_start": 141,
+      "aa_end": 150,
+      "aa_len": 10,
+      "peptide": "KVGSLQYLAL"
+    },
+    {
+      "gene": "rev",
+      "aa_start": 69,
+      "aa_end": 77,
+      "aa_len": 9,
+      "peptide": "EPVPLQLPP"
+    },
+    {
+      "gene": "vpu",
+      "aa_start": 48,
+      "aa_end": 57,
+      "aa_len": 10,
+      "peptide": "ERAEDSGNES"
+    },
+    {
+      "gene": "env",
+      "aa_start": 34,
+      "aa_end": 43,
+      "aa_len": 10,
+      "peptide": "LWVTVYYGVP"
+    },
+    {
+      "gene": "env",
+      "aa_start": 253,
+      "aa_end": 264,
+      "aa_len": 12,
+      "peptide": "PVVSTQLLLNGS"
+    },
+    {
+      "gene": "env",
+      "aa_start": 478,
+      "aa_end": 487,
+      "aa_len": 10,
+      "peptide": "NWRSELYKYK"
+    },
+    {
+      "gene": "env",
+      "aa_start": 568,
+      "aa_end": 576,
+      "aa_len": 9,
+      "peptide": "LTVWGIKQL"
+    }
+  ],
+  "top_ctl_9mers": [
+    {
+      "gene": "pol",
+      "aa_pos": 559,
+      "hxb2_span": "3311..3337",
+      "epitope_9mer": "WQATWIPEW",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 4
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 560,
+      "hxb2_span": "3314..3340",
+      "epitope_9mer": "QATWIPEWE",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 3
+    },
+    {
+      "gene": "gag",
+      "aa_pos": 129,
+      "hxb2_span": "720..746",
+      "epitope_9mer": "SQNYPIVQN",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "gag",
+      "aa_pos": 191,
+      "hxb2_span": "906..932",
+      "epitope_9mer": "VGGHQAAMQ",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "gag",
+      "aa_pos": 192,
+      "hxb2_span": "909..935",
+      "epitope_9mer": "GGHQAAMQM",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "gag",
+      "aa_pos": 193,
+      "hxb2_span": "912..938",
+      "epitope_9mer": "GHQAAMQML",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "gag",
+      "aa_pos": 194,
+      "hxb2_span": "915..941",
+      "epitope_9mer": "HQAAMQMLK",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 175,
+      "hxb2_span": "2159..2185",
+      "epitope_9mer": "KQWPLTEEK",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 176,
+      "hxb2_span": "2162..2188",
+      "epitope_9mer": "QWPLTEEKI",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 233,
+      "hxb2_span": "2333..2359",
+      "epitope_9mer": "LNKRTQDFW",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 234,
+      "hxb2_span": "2336..2362",
+      "epitope_9mer": "NKRTQDFWE",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 235,
+      "hxb2_span": "2339..2365",
+      "epitope_9mer": "KRTQDFWEV",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 374,
+      "hxb2_span": "2756..2782",
+      "epitope_9mer": "HQKEPPFLW",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 375,
+      "hxb2_span": "2759..2785",
+      "epitope_9mer": "QKEPPFLWM",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 561,
+      "hxb2_span": "3317..3343",
+      "epitope_9mer": "ATWIPEWEF",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 562,
+      "hxb2_span": "3320..3346",
+      "epitope_9mer": "TWIPEWEFV",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 563,
+      "hxb2_span": "3323..3349",
+      "epitope_9mer": "WIPEWEFVN",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 575,
+      "hxb2_span": "3359..3385",
+      "epitope_9mer": "LVKLWYQLE",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 771,
+      "hxb2_span": "3947..3973",
+      "epitope_9mer": "PGIWQLDCT",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 772,
+      "hxb2_span": "3950..3976",
+      "epitope_9mer": "GIWQLDCTH",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 773,
+      "hxb2_span": "3953..3979",
+      "epitope_9mer": "IWQLDCTHL",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 774,
+      "hxb2_span": "3956..3982",
+      "epitope_9mer": "WQLDCTHLE",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 853,
+      "hxb2_span": "4193..4219",
+      "epitope_9mer": "GIPYNPQSQ",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 854,
+      "hxb2_span": "4196..4222",
+      "epitope_9mer": "IPYNPQSQG",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    },
+    {
+      "gene": "pol",
+      "aa_pos": 855,
+      "hxb2_span": "4199..4225",
+      "epitope_9mer": "PYNPQSQGV",
+      "max_frame_depth": 1,
+      "n_WQ_locked": 2
+    }
+  ],
+  "mrna_viterbi_optimization_H9": {
+    "HIV1_Gag_500aa": {
+      "aa_len": 500,
+      "encodings": {
+        "Native_HIV1": {
+          "len_bp": 1500,
+          "gc_pct": 44.13333333333333,
+          "A_pct": 36.8,
+          "U_pct": 19.066666666666666,
+          "n_CpG": 15,
+          "cpg_oe": 0.20782497781721385,
+          "human_CAI": 0.7034360786751296,
+          "antisense_stops": 31,
+          "tgg_GA_traps": 8,
+          "n_polyU_TTTT": 8,
+          "n_homopol4_all": 50,
+          "PR2_ok_pct": 52.07253886010362,
+          "nonenv_3600_pct": 84.54820623445275
+        },
+        "naive_max_human": {
+          "len_bp": 1500,
+          "gc_pct": 63.6,
+          "A_pct": 26.13333333333333,
+          "U_pct": 10.266666666666667,
+          "n_CpG": 73,
+          "cpg_oe": 0.4821804690185158,
+          "human_CAI": 1.0,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 8,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 38,
+          "PR2_ok_pct": 53.28445747800586,
+          "nonenv_3600_pct": 74.92905544854155
+        },
+        "toric_zap_stealth": {
+          "len_bp": 1500,
+          "gc_pct": 58.733333333333334,
+          "A_pct": 29.666666666666668,
+          "U_pct": 11.600000000000001,
+          "n_CpG": 0,
+          "cpg_oe": 0.0,
+          "human_CAI": 0.9415530531578494,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 8,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 29,
+          "PR2_ok_pct": 52.224880382775105,
+          "nonenv_3600_pct": 67.69318311956025
+        },
+        "toric_zap_polyU_shield": {
+          "len_bp": 1500,
+          "gc_pct": 57.53333333333334,
+          "A_pct": 30.866666666666664,
+          "U_pct": 11.600000000000001,
+          "n_CpG": 0,
+          "cpg_oe": 0.0,
+          "human_CAI": 0.9335923774356403,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 8,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 0,
+          "PR2_ok_pct": 53.24644549763033,
+          "nonenv_3600_pct": 68.60292890520695
+        }
+      }
+    },
+    "HIV1_Vif_192aa": {
+      "aa_len": 192,
+      "encodings": {
+        "Native_HIV1": {
+          "len_bp": 576,
+          "gc_pct": 42.01388888888889,
+          "A_pct": 36.11111111111111,
+          "U_pct": 21.875,
+          "n_CpG": 1,
+          "cpg_oe": 0.040453074433656956,
+          "human_CAI": 0.6948355715643117,
+          "antisense_stops": 12,
+          "tgg_GA_traps": 4,
+          "n_polyU_TTTT": 3,
+          "n_homopol4_all": 15,
+          "PR2_ok_pct": 52.67686424474187,
+          "nonenv_3600_pct": 84.70182055353902
+        },
+        "naive_max_human": {
+          "len_bp": 576,
+          "gc_pct": 61.63194444444444,
+          "A_pct": 26.38888888888889,
+          "U_pct": 11.979166666666668,
+          "n_CpG": 23,
+          "cpg_oe": 0.4224699718885765,
+          "human_CAI": 1.0,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 4,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 15,
+          "PR2_ok_pct": 52.98076923076923,
+          "nonenv_3600_pct": 82.38855490018149
+        },
+        "toric_zap_stealth": {
+          "len_bp": 576,
+          "gc_pct": 57.638888888888886,
+          "A_pct": 28.47222222222222,
+          "U_pct": 13.88888888888889,
+          "n_CpG": 0,
+          "cpg_oe": 0.0,
+          "human_CAI": 0.950646362499078,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 4,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 14,
+          "PR2_ok_pct": 53.29181494661921,
+          "nonenv_3600_pct": 80.41397120200334
+        },
+        "toric_zap_polyU_shield": {
+          "len_bp": 576,
+          "gc_pct": 56.25,
+          "A_pct": 29.86111111111111,
+          "U_pct": 13.88888888888889,
+          "n_CpG": 0,
+          "cpg_oe": 0.0,
+          "human_CAI": 0.9439325945492433,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 4,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 1,
+          "PR2_ok_pct": 51.88172043010753,
+          "nonenv_3600_pct": 79.36231649395509
+        }
+      }
+    },
+    "Pan_HIV1M_GagPolVif_Mosaic": {
+      "aa_len": 555,
+      "n_domains": 32,
+      "encodings": {
+        "naive_max_human": {
+          "len_bp": 1665,
+          "gc_pct": 73.87387387387388,
+          "A_pct": 16.636636636636638,
+          "U_pct": 9.48948948948949,
+          "n_CpG": 151,
+          "cpg_oe": 0.6680279053939084,
+          "human_CAI": 1.0,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 9,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 88,
+          "PR2_ok_pct": 51.696192989068976,
+          "nonenv_3600_pct": 82.73602693219104
+        },
+        "toric_zap_stealth": {
+          "len_bp": 1665,
+          "gc_pct": 64.8048048048048,
+          "A_pct": 24.324324324324326,
+          "U_pct": 10.87087087087087,
+          "n_CpG": 0,
+          "cpg_oe": 0.0,
+          "human_CAI": 0.9225867187248608,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 9,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 15,
+          "PR2_ok_pct": 55.38223721191681,
+          "nonenv_3600_pct": 77.30658065846231
+        },
+        "toric_zap_polyU_shield": {
+          "len_bp": 1665,
+          "gc_pct": 64.08408408408408,
+          "A_pct": 25.045045045045043,
+          "U_pct": 10.87087087087087,
+          "n_CpG": 0,
+          "cpg_oe": 0.0,
+          "human_CAI": 0.9189489014985273,
+          "antisense_stops": 0,
+          "tgg_GA_traps": 9,
+          "n_polyU_TTTT": 0,
+          "n_homopol4_all": 0,
+          "PR2_ok_pct": 56.810966810966825,
+          "nonenv_3600_pct": 75.76110855346711
+        }
+      }
+    }
+  },
+  "runtime_s": 0.28165102005004883
+}
