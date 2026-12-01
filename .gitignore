@@ -1,0 +1,15 @@
+*.zip
+data/ncbi_cache/
+data/*.npz
+data/*.fna.gz
+data/*.faa.gz
+*.part
+*.tmp
+_archive_dev/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.toc
