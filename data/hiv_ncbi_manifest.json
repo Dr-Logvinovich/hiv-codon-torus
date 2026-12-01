@@ -1,0 +1,330 @@
+{
+  "genomes": {
+    "HIV1_M_B_HXB2": {
+      "key": "HIV1_M_B_HXB2",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "Reference HIV-1 Group M Subtype B (HXB2)",
+      "acc": "NC_001802.1",
+      "slen": 9181,
+      "title": "Human immunodeficiency virus 1, complete genome"
+    },
+    "HIV1_M_B_LAI": {
+      "key": "HIV1_M_B_LAI",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "Canonical HIV-1 M Subtype B provirus (LAI/BRU, vector-free)",
+      "acc": "K02013.1",
+      "slen": 9229,
+      "title": "Human immunodeficiency virus type 1, isolate BRU, complete genome (LAV-1)"
+    },
+    "HIV1_M_A1": {
+      "key": "HIV1_M_A1",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M Subtype A1",
+      "acc": "AB253429.1",
+      "slen": 9690,
+      "title": "Human immunodeficiency virus 1 proviral DNA, complete genome, clone: p92UG037A40"
+    },
+    "HIV1_M_C": {
+      "key": "HIV1_M_C",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M Subtype C (world #1 clade)",
+      "acc": "U46016.1",
+      "slen": 9031,
+      "title": "Human immunodeficiency virus type 1 subtype C complete proviral genome"
+    },
+    "HIV1_M_D": {
+      "key": "HIV1_M_D",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M Subtype D",
+      "acc": "K03454.1",
+      "slen": 9176,
+      "title": "Human immunodeficiency virus type 1, isolate ELI, complete genome"
+    },
+    "HIV1_M_F1": {
+      "key": "HIV1_M_F1",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M Subtype F1",
+      "acc": "AF077336.1",
+      "slen": 8903,
+      "title": "HIV-1 isolate VI850 from Democratic Republic of the Congo, complete genome"
+    },
+    "HIV1_M_G": {
+      "key": "HIV1_M_G",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M Subtype G",
+      "acc": "AF084936.1",
+      "slen": 9707,
+      "title": "HIV-1 subtype G from Democratic Republic of the Congo, complete genome"
+    },
+    "HIV1_M_H": {
+      "key": "HIV1_M_H",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M Subtype H",
+      "acc": "AF190127.1",
+      "slen": 9056,
+      "title": "HIV-1 isolate VI991 from Belgium Gag polyprotein (gag), Pol polyprotein (pol), Vif (vif), Vpr (vpr), truncated Tat (tat), Rev (rev), truncated Vpu (vpu), envelope glycoprotein precursor (env), and Nef (nef) genes, complete cds"
+    },
+    "HIV1_M_CRF01_AE": {
+      "key": "HIV1_M_CRF01_AE",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M CRF01_AE",
+      "acc": "U54771.1",
+      "slen": 9203,
+      "title": "HIV-1 strain CM240, partial genome"
+    },
+    "HIV1_M_CRF02_AG": {
+      "key": "HIV1_M_CRF02_AG",
+      "clade": "hiv1_M",
+      "phenotype": "pandemic",
+      "notes": "HIV-1 Group M CRF02_AG",
+      "acc": "L39106.1",
+      "slen": 9201,
+      "title": "Human immunodeficiency virus type 1 gag polyprotein (gag), pol polyprotein (pol), vpr protein (vpr), vif protein (vif), rev protein (rev), vpu protein (vpu), env polyprotein (env), and nef protein (nef) genes, complete cds"
+    },
+    "HIV1_O_ANT70": {
+      "key": "HIV1_O_ANT70",
+      "clade": "hiv1_ONP",
+      "phenotype": "non_pandemic",
+      "notes": "HIV-1 Group O (gorilla jump)",
+      "acc": "L20587.1",
+      "slen": 9754,
+      "title": "Human immunodeficiency virus type 1, complete genome"
+    },
+    "HIV1_N_YBF30": {
+      "key": "HIV1_N_YBF30",
+      "clade": "hiv1_ONP",
+      "phenotype": "non_pandemic",
+      "notes": "HIV-1 Group N (chimpanzee jump)",
+      "acc": "AJ006022.1",
+      "slen": 9182,
+      "title": "Human immunodeficiency virus type 1 complete proviral genome"
+    },
+    "HIV1_P_RBF168": {
+      "key": "HIV1_P_RBF168",
+      "clade": "hiv1_ONP",
+      "phenotype": "non_pandemic",
+      "notes": "HIV-1 Group P (gorilla jump)",
+      "acc": "GU111555.1",
+      "slen": 9869,
+      "title": "HIV-1 isolate RBF168 from France, complete genome"
+    },
+    "SIVcpz_Ptt_MB66": {
+      "key": "SIVcpz_Ptt_MB66",
+      "clade": "siv_ape",
+      "phenotype": "ape_ancestor",
+      "notes": "SIVcpzPtt (Cameroon chimp; HIV-1 M ancestor)",
+      "acc": "DQ373063.1",
+      "slen": 9281,
+      "title": "Simian immunodeficiency virus isolate SIVcpzMB66, complete genome"
+    },
+    "SIVcpz_Ptt_GAB1": {
+      "key": "SIVcpz_Ptt_GAB1",
+      "clade": "siv_ape",
+      "phenotype": "ape_ancestor",
+      "notes": "SIVcpzPtt GAB1 (Gabon chimp)",
+      "acc": "X52154.1",
+      "slen": 9811,
+      "title": "Chimpanzee immunodeficieny virus (CIV) (SIV(cpz)) genome"
+    },
+    "SIVcpz_Pts_TAN1": {
+      "key": "SIVcpz_Pts_TAN1",
+      "clade": "siv_ape",
+      "phenotype": "ape_ancestor",
+      "notes": "SIVcpzPts TAN1 (Eastern chimp; non-zoonotic)",
+      "acc": "AF447763.1",
+      "slen": 9326,
+      "title": "Simian immunodeficiency virus isolate SIVcpzTAN1, complete genome"
+    },
+    "SIVgor_CP684": {
+      "key": "SIVgor_CP684",
+      "clade": "siv_ape",
+      "phenotype": "ape_ancestor",
+      "notes": "SIVgor (Western lowland gorilla; HIV-1 O/P ancestor)",
+      "acc": "FJ424871.1",
+      "slen": 9143,
+      "title": "Simian immunodeficiency virus isolate SIVgorCP684con, complete genome"
+    },
+    "HIV2_A_BEN": {
+      "key": "HIV2_A_BEN",
+      "clade": "hiv2_smm",
+      "phenotype": "attenuated_human",
+      "notes": "HIV-2 Group A RefSeq",
+      "acc": "NC_001722.1",
+      "slen": 10359,
+      "title": "Human immunodeficiency virus 2, complete genome"
+    },
+    "HIV2_B_EHO": {
+      "key": "HIV2_B_EHO",
+      "clade": "hiv2_smm",
+      "phenotype": "attenuated_human",
+      "notes": "HIV-2 Group B (EHO)",
+      "acc": "U27200.1",
+      "slen": 10351,
+      "title": "Human immunodeficiency virus type 2 EHO, complete genome"
+    },
+    "SIVsmm_SL92b": {
+      "key": "SIVsmm_SL92b",
+      "clade": "hiv2_smm",
+      "phenotype": "natural_host",
+      "notes": "SIVsmm (Sooty mangabey; HIV-2 ancestor)",
+      "acc": "AF334679.1",
+      "slen": 9613,
+      "title": "Simian immunodeficiency virus strain SIVsmSL92b, complete genome"
+    },
+    "SIVmac239": {
+      "key": "SIVmac239",
+      "clade": "hiv2_smm",
+      "phenotype": "pathogenic_macaque",
+      "notes": "SIVmac239 (Rhesus macaque AIDS model)",
+      "acc": "M33262.1",
+      "slen": 10535,
+      "title": "Simian (macaque) immunodeficiency virus, isolate 239, complete proviral genome and flanking sequence"
+    },
+    "SIVagm_ver": {
+      "key": "SIVagm_ver",
+      "clade": "siv_monkey",
+      "phenotype": "natural_host",
+      "notes": "SIVagm (African green monkey)",
+      "acc": "NC_001549.1",
+      "slen": 9623,
+      "title": "Simian immunodeficiency virus, complete genome"
+    },
+    "SIVagm_sab1": {
+      "key": "SIVagm_sab1",
+      "clade": "siv_monkey",
+      "phenotype": "natural_host",
+      "notes": "SIVagmSab (Sabaeus monkey)",
+      "acc": "U04005.1",
+      "slen": 10036,
+      "title": "Simian immunodeficiency virus - agm.sab-1, complete genome"
+    },
+    "SIVmnd1_GB1": {
+      "key": "SIVmnd1_GB1",
+      "clade": "siv_monkey",
+      "phenotype": "natural_host",
+      "notes": "SIVmnd-1 (Mandrill)",
+      "acc": "M27470.1",
+      "slen": 9215,
+      "title": "Simian immunodeficiency virus, complete genome"
+    },
+    "SIVsyk173": {
+      "key": "SIVsyk173",
+      "clade": "siv_monkey",
+      "phenotype": "natural_host",
+      "notes": "SIVsyk (Sykes monkey)",
+      "acc": "L06042.1",
+      "slen": 9597,
+      "title": "Simian immunodeficiency virus complete genome"
+    },
+    "SIVcol_CGU1": {
+      "key": "SIVcol_CGU1",
+      "clade": "siv_monkey",
+      "phenotype": "natural_host",
+      "notes": "SIVcol (Colobus monkey)",
+      "acc": "AF301156.1",
+      "slen": 8728,
+      "title": "Simian immunodeficiency virus virus strain SIVcolCGU1, complete genome"
+    },
+    "FIV_Petaluma": {
+      "key": "FIV_Petaluma",
+      "clade": "lenti_nonprimate",
+      "phenotype": "nonprimate_lenti",
+      "notes": "Feline immunodeficiency virus",
+      "acc": "NC_001482.1",
+      "slen": 9474,
+      "title": "Feline immunodeficiency virus complete genome"
+    },
+    "BIV_R29": {
+      "key": "BIV_R29",
+      "clade": "lenti_nonprimate",
+      "phenotype": "nonprimate_lenti",
+      "notes": "Bovine immunodeficiency virus",
+      "acc": "NC_001413.1",
+      "slen": 8482,
+      "title": "Bovine immunodeficiency-like virus, complete proviral genome"
+    },
+    "EIAV": {
+      "key": "EIAV",
+      "clade": "lenti_nonprimate",
+      "phenotype": "nonprimate_lenti",
+      "notes": "Equine infectious anemia virus",
+      "acc": "NC_001450.1",
+      "slen": 8359,
+      "title": "Equine infectious anemia virus, complete genome"
+    },
+    "Visna_Maedi": {
+      "key": "Visna_Maedi",
+      "clade": "lenti_nonprimate",
+      "phenotype": "nonprimate_lenti",
+      "notes": "Visna/maedi virus (sheep)",
+      "acc": "NC_001452.1",
+      "slen": 9202,
+      "title": "Visna/Maedi virus strain kv1772, complete genome"
+    },
+    "CAEV": {
+      "key": "CAEV",
+      "clade": "lenti_nonprimate",
+      "phenotype": "nonprimate_lenti",
+      "notes": "Caprine arthritis encephalitis virus (goat)",
+      "acc": "NC_001463.1",
+      "slen": 9189,
+      "title": "Caprine arthritis-encephalitis virus, complete genome"
+    },
+    "HTLV1": {
+      "key": "HTLV1",
+      "clade": "retro_ctrl",
+      "phenotype": "deltaretrovirus",
+      "notes": "Human T-lymphotropic virus 1",
+      "acc": "NC_001436.1",
+      "slen": 8507,
+      "title": "Human T-lymphotropic virus 1, complete genome"
+    },
+    "HTLV2": {
+      "key": "HTLV2",
+      "clade": "retro_ctrl",
+      "phenotype": "deltaretrovirus",
+      "notes": "Human T-lymphotropic virus 2",
+      "acc": "NC_001488.1",
+      "slen": 8952,
+      "title": "Human T-lymphotropic virus 2, complete proviral genome"
+    },
+    "PFV_Foamy": {
+      "key": "PFV_Foamy",
+      "clade": "retro_ctrl",
+      "phenotype": "spumavirus",
+      "notes": "Prototype foamy virus",
+      "acc": "NC_001736.1",
+      "slen": 13242,
+      "title": "Human foamy virus, complete genome"
+    },
+    "HERV_K113": {
+      "key": "HERV_K113",
+      "clade": "herv_fossil",
+      "phenotype": "endogenous_fossil",
+      "notes": "HERV-K113 endogenous fossil (chr19)",
+      "acc": "AY037928.1",
+      "slen": 9472,
+      "title": "Human endogenous retrovirus K113 complete genome"
+    },
+    "HERV_K115": {
+      "key": "HERV_K115",
+      "clade": "herv_fossil",
+      "phenotype": "endogenous_fossil",
+      "notes": "HERV-K115 endogenous fossil (chr8)",
+      "acc": "AY037929.1",
+      "slen": 9463,
+      "title": "Human endogenous retrovirus K115 complete genome"
+    }
+  },
+  "version": "3.4.0",
+  "timestamp_utc": "2026-11-30T17:02:11Z"
+}
