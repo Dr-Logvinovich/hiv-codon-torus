@@ -1,0 +1,33 @@
+>Feature ref|NM_000558.5|
+1	577	gene
+			gene	HBA1
+			gene_syn	ECYT7
+			gene_syn	HBA-T3
+			gene_syn	HBH
+			gene_syn	METHBA
+			gene_desc	hemoglobin subunit alpha 1
+			db_xref	GeneID:3039
+			db_xref	HGNC:HGNC:4823
+			db_xref	MIM:141800
+1	132	exon
+			inference	alignment:Splign:2.1.0
+38	466	CDS
+			product	hemoglobin subunit alpha
+			product	alpha one globin
+			product	hemoglobin alpha 1 globin chain
+			product	delta globin
+			product	alpha-2 globin chain
+			product	hemoglobin, alpha 1
+			product	alpha globin chain
+			protein_id	ref|NP_000549.1|
+			db_xref	CCDS:CCDS10399.1
+133	337	exon
+			inference	alignment:Splign:2.1.0
+338	577	exon
+			inference	alignment:Splign:2.1.0
+556	561	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+577	577	polyA_site
+			note	major polyA site
+
