@@ -5,7 +5,7 @@
 ### Exact Spectral Algebra on the Double-Stranded Codon Torus 𝕋<sub>4</sub><sup>3</sup> = (ℤ/4ℤ)<sup>3</sup>
 **Host-Restriction Operators · Second-Strand Latency (*ASP*) · 12-nt Perez Resonance · 53-Genome Humanization Locks · Full 3.12-Gb Human `T2T-CHM13v2.0` Audits · Deterministic `ToricVax` mRNA Vaccine Blueprints · Standalone 3D Browser Studio**
 
-[![Launch 3D Studio in Browser](https://img.shields.io/badge/%E2%96%B6%20Launch%203D%20Studio-Open%20in%20Browser%20(v1.4.1%20%C2%B7%2020%2F20%20PASS)-ec4899.svg)](https://raw.githack.com/Dr-Logvinovich/hiv-codon-torus/main/hiv_codon_torus_studio_v1_4_1.html)
+[![Launch 3D Studio Live](https://img.shields.io/badge/%E2%96%B6%20Live%203D%20Studio-GitHub%20Pages%20(v1.4.1%20%C2%B7%2020%2F20%20PASS)-ec4899.svg)](https://dr-logvinovich.github.io/hiv-codon-torus/hiv_codon_torus_studio_v1_4_1.html)
 [![Zenodo DOI v1](https://zenodo.org/badge/DOI/10.5281/zenodo.24710870.svg)](https://doi.org/10.5281/zenodo.24710870)
 [![Zenodo All Versions](https://img.shields.io/badge/Zenodo%20Concept%20DOI-10.5281%2Fzenodo.24710869-0b7285.svg)](https://doi.org/10.5281/zenodo.24710869)
 [![CI Verification](https://github.com/Dr-Logvinovich/hiv-codon-torus/actions/workflows/verify.yml/badge.svg)](https://github.com/Dr-Logvinovich/hiv-codon-torus/actions/workflows/verify.yml)
@@ -25,7 +25,7 @@
 
 <br>
 
-**[▶ Open Live 3D Studio in Browser](https://raw.githack.com/Dr-Logvinovich/hiv-codon-torus/main/hiv_codon_torus_studio_v1_4_1.html)** &nbsp;·&nbsp; **[Read 31-Page Monograph (PDF, v3.7.0)](HIV_Klein_V4_Codon_Torus_v3.7.0.pdf)** &nbsp;·&nbsp; **[LaTeX Source](HIV_Klein_V4_Codon_Torus_v3.7.0.tex)** &nbsp;·&nbsp; **[Engine v3.8.0 Extensions](#two-engine-versions-in-this-repository-v370-vs-v380)** &nbsp;·&nbsp; **[Master Report](results/HIV_TORUS_MASTER_REPORT.md)** &nbsp;·&nbsp; **[Vaccine GenBank Blueprints](results/vaccine_blueprint/)** &nbsp;·&nbsp; **[6.23-Gb Safe CRISPR Guides](results/vaccine_blueprint/pan_hiv1M_safe_crispr_guides_6Gb.tsv)** &nbsp;·&nbsp; **[963-MB Frozen Zenodo Bundle](https://doi.org/10.5281/zenodo.24710870)**
+**[▶ Launch Live 3D Studio in Browser](https://dr-logvinovich.github.io/hiv-codon-torus/hiv_codon_torus_studio_v1_4_1.html)** &nbsp;·&nbsp; **[Read 31-Page Monograph (PDF, v3.7.0)](HIV_Klein_V4_Codon_Torus_v3.7.0.pdf)** &nbsp;·&nbsp; **[LaTeX Source](HIV_Klein_V4_Codon_Torus_v3.7.0.tex)** &nbsp;·&nbsp; **[Engine v3.8.0 Extensions](#two-engine-versions-in-this-repository-v370-vs-v380)** &nbsp;·&nbsp; **[Master Report](results/HIV_TORUS_MASTER_REPORT.md)** &nbsp;·&nbsp; **[Vaccine GenBank Blueprints](results/vaccine_blueprint/)** &nbsp;·&nbsp; **[6.23-Gb Safe CRISPR Guides](results/vaccine_blueprint/pan_hiv1M_safe_crispr_guides_6Gb.tsv)** &nbsp;·&nbsp; **[963-MB Frozen Zenodo Bundle](https://doi.org/10.5281/zenodo.24710870)**
 
 </div>
 
@@ -34,11 +34,11 @@
 ## Interactive 3D Codon-Torus Studio (`hiv_codon_torus_studio_v1_4_1.html`)
 
 <p align="center">
-  <a href="https://raw.githack.com/Dr-Logvinovich/hiv-codon-torus/main/hiv_codon_torus_studio_v1_4_1.html" target="_blank">
+  <a href="https://dr-logvinovich.github.io/hiv-codon-torus/hiv_codon_torus_studio_v1_4_1.html">
     <img src="scren_hiv.png" width="100%" alt="HIV Codon Torus 3D Studio v1.4.1 — Click to Launch Live in Browser" />
   </a>
   <br>
-  <a href="https://raw.githack.com/Dr-Logvinovich/hiv-codon-torus/main/hiv_codon_torus_studio_v1_4_1.html">
+  <a href="https://dr-logvinovich.github.io/hiv-codon-torus/hiv_codon_torus_studio_v1_4_1.html">
     <img src="https://img.shields.io/badge/%E2%96%B6%20LAUNCH%20LIVE%20IN%20BROWSER-HIV%20Codon%20Torus%203D%20Studio%20v1.4.1-ec4899?style=for-the-badge" alt="Launch Live in Browser" />
   </a>
   &nbsp;
@@ -50,10 +50,10 @@
     <img src="https://img.shields.io/badge/%3C%2F%3E%20VIEW%20SOURCE-hiv__codon__torus__studio__v1__4__1.html-1d2c49?style=for-the-badge" alt="View HTML Source" />
   </a>
   <br>
-  <em><b>HIV Codon Torus 3D Studio v1.4.1</b> — 100% self-contained single-file browser workstation (~276 KB, zero external JS/CSS dependencies, <code>20/20</code> Zero-RNG startup proofs). Click the preview above to run live in your browser, or download <a href="hiv_codon_torus_studio_v1_4_1.html"><code>hiv_codon_torus_studio_v1_4_1.html</code></a> for offline use.</em>
+  <em><b>HIV Codon Torus 3D Studio v1.4.1</b> — 100% self-contained single-file browser workstation (~276 KB, zero external JS/CSS dependencies, <code>20/20</code> Zero-RNG startup proofs). Click the preview above to launch live via GitHub Pages, or download <a href="hiv_codon_torus_studio_v1_4_1.html"><code>hiv_codon_torus_studio_v1_4_1.html</code></a> for offline use.</em>
 </p>
 
-**[`hiv_codon_torus_studio_v1_4_1.html`](https://raw.githack.com/Dr-Logvinovich/hiv-codon-torus/main/hiv_codon_torus_studio_v1_4_1.html)** packages all 11 tracks of the research suite together with the post-monograph `v3.8.0` extensions into an interactive real-time 3D Canvas cockpit — no Python, server, or build step required:
+**[`hiv_codon_torus_studio_v1_4_1.html`](https://dr-logvinovich.github.io/hiv-codon-torus/hiv_codon_torus_studio_v1_4_1.html)** packages all 11 tracks of the research suite together with the post-monograph `v3.8.0` extensions into an interactive real-time 3D Canvas cockpit — no Python, server, or build step required:
 
 - **20/20 Startup Zero-RNG Algebraic Proofs:** Automatically verifies FIPS 180-4 SHA-256, IEEE CRC-32, Theorem H0 exact rational chirality (`3/8192` &amp; `3/524288`), S569T triple coupling inside Mirror *ASP*, Theorem H6-NoGo (`0/3,072` same-strand dual stops), Theorem V1 (`400/400` dipeptides; sole `WG` obstruction), exact Turner 2004 RNA MFE ΔG°<sub>37</sub>, and Theorem H10c Beta-Binomial Jensen bounds on page load.
 - **Five Interactive Scientific Pillars:**
@@ -336,7 +336,7 @@ python3 hiv_torus_engine_v3_8_0.py --self-test        # 75/75 exact Zero-RNG alg
 python3 hiv_torus_engine_v3_8_0.py --offtarget-mm3    # Exact 0..3mm + NGG/NAG MIT/CFD 6.23-Gb audit
 python3 hiv_torus_engine_v3_8_0.py --all              # Full v3.8.0 11-track pipeline
 
-# --- C. Interactive 3D Browser Studio (Zero Installation) ---
+# --- C. Interactive 3D Browser Studio (Live via GitHub Pages or Offline) ---
 open hiv_codon_torus_studio_v1_4_1.html               # macOS (or double-click on Windows / Linux)
 ```
 
@@ -405,7 +405,7 @@ This repository is part of a unified, **100% Zero-RNG** open-science research su
 | **[`human-t2t-torus-atlas`](https://github.com/Dr-Logvinovich/human-t2t-torus-atlas)** | **Complete Human Karyotype (`T2T-CHM13v2.0`)** | Full 24-chromosome (`chr1`–`chrY`) telomere-to-telomere Klein V<sub>4</sub> spectral atlas, euchromatin vs. satellite heterochromatin decomposition, and toric ideograms |
 | **[`virome-oncogenomics-torus`](https://github.com/Dr-Logvinovich/virome-oncogenomics-torus)** | **Human Virome, Oncoviruses &amp; Mutagenesis** | Reference-free chiral detection of integrated viruses and oncoviruses, exact mutational Jacobians, and double-hit mutagenesis operators |
 | **[`longevity-codon-torus`](https://github.com/Dr-Logvinovich/longevity-codon-torus)** | **Comparative Animal Longevity &amp; Ancient DNA** | Multi-species chromosome geometry across living animals, extreme-longevity taxa, ancient humans/hominins, and extinct Ice-Age fauna |
-| **[`hiv-codon-torus`](https://github.com/Dr-Logvinovich/hiv-codon-torus)** *(this repo)* | **HIV-1 / Lentiviruses, Latency (`ASP`), `ToricVax` &amp; 3D Studio** | 11 tracks (`H1`–`H11`), 53-genome locks, 6.23-Gb `0..3mm` CRISPR audit, 130,857-protein proteome screen, 4 GenBank/FASTA mRNA blueprints, and single-file 3D Studio |
+| **[`hiv-codon-torus`](https://github.com/Dr-Logvinovich/hiv-codon-torus)** *(this repo)* | **HIV-1 / Lentiviruses, Latency (`ASP`), `ToricVax` &amp; 3D Studio** | 11 tracks (`H1`–`H11`), 53-genome locks, 6.23-Gb `0..3mm` CRISPR audit, 130,857-protein proteome screen, 4 GenBank/FASTA mRNA blueprints, and live 3D Studio |
 
 ---
 
